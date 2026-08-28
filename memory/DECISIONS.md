@@ -70,3 +70,16 @@ Locks. Do not contradict without an explicit user override.
 - If the only stored topo is that blur, use a **public wall overview** from another source (geiselstein.com, Stadler, Climbers Paradise, Deichjodler). Never invent a pitch-by-pitch drawing.
 - If no honest public topo exists for that wall, show **no topo** rather than a blur or the wrong mountain.
 - Blocklist lives in `web/media-map.js` (`PAYWALL_BLUR` + `resolveMedia`).
+
+## 2026-08-28 — Two search areas: Home Alps vs Dolomites
+
+- The site has **two functions**, not one mixed catalog.
+- **Home Alps** is the Bad Tölz weekend picker (≤2 h drive). Unchanged.
+- **Dolomites** is a selectable search area (`#/dolomites`). UNESCO Dolomites plus named bordering groups (Lienzer Dolomiten, Brenta). Massif is a card label, not a second picker.
+- Same locks: max UIAA 6, few pitches at 6, max 10 pitches, well-protected multi-pitch, north when hot, Saturday long / Sunday short.
+- **Drive filter is off** for Dolomites. Approach walk/lift is scored instead of Tölz minutes and e-bike.
+- Over-grade and over-pitch stay in All, never the default.
+- French 6b “plaisir” is still over grade.
+- Via ferrata is not the pick.
+- No Vertical Life / Panico / Scoiattoli paid topos. No bergsteigen PRO blurs. Empty tile if no honest public topo.
+- Home remains Bad Tölz. Dolomites is a trip, not a new home.

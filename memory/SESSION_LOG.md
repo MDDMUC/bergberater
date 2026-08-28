@@ -128,3 +128,19 @@ Catalog is now 101 named cards.
 - Confirm Dacherl Weg grade, pitches, bolts when the user has a guidebook.
 - Nebelgespenst still empty.
 - Unused leftover `adamplatte-zugang.jpg` committed with this batch because the user asked to ship everything uncommitted.
+
+## 2026-08-28 — Dolomites search area + sport crags
+
+- Second function: **Dolomites** search area, switched from Home Alps (Bad Tölz). Hash `#/dolomites` / `#/dolomites/<id>`. Drive filter off; same grade / pitch / protection / shade locks.
+- Catalog: **109** cards — named MSL (Cinque Torri, Falzarego, Sella/Vallon, Lastoni, Fanes, Cadini, Lienzer, Brenta) **plus 23 packed sport crags** (Cinque Torri sport, Città dei Sassi, Frea, Pian Schiavaneis, Landro, Oucèra Basse, …). Chip **Sport crags** is Dolomites-only. Over-grade/over-pitch stay in All.
+- Public topos: Kostner hut photo-topos (Mani, Gino, Ercole, Lago), Ghedina SummitPost. guidedolomiti webps/Averau grade photo 403 — tiles empty. No VL/Panico plates, no bergsteigen blurs.
+- Scoring: `SELECTION_DOLOMITES` (no drive/ebike; approach weight). Sport crags scored as short rest/storm days; they do not steal the Sat/Sun MSL pair.
+- Memory: `DECISIONS.md` 2026-08-28 lock. Sources: `knowledge/DOLOMITES-SOURCES.md`, `DOLOMITES-TOPOS.md`.
+
+**Trip briefs written:** none (dates not locked).
+
+**Open:**
+- Dates + base valley for a real brief
+- More public raster topos
+- Antonio vs Antonia
+- Gino Bellumat 6a vs 6a+ obl conflict

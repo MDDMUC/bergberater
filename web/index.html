@@ -48,6 +48,19 @@
       </nav>
     </div>
 
+    <div class="region-switch" id="region-switch" role="group" aria-label="Search area">
+      <a class="region-btn" id="region-alps" href="#/" aria-pressed="true" data-region="alps">
+        <span class="region-kicker">Search area</span>
+        <span class="region-name">Home Alps</span>
+        <span class="region-meta">Bad Tölz · ~2 hours</span>
+      </a>
+      <a class="region-btn" id="region-dolomites" href="#/dolomites" aria-pressed="false" data-region="dolomites">
+        <span class="region-kicker">Search area</span>
+        <span class="region-name">Dolomites</span>
+        <span class="region-meta">Well-protected multi-pitch</span>
+      </a>
+    </div>
+
     <header class="mast" id="home-mast">
       <div>
         <p class="eyebrow" id="eyebrow">Bad Tölz · about 2 hours · north when it’s hot</p>
@@ -88,6 +101,7 @@
         <button class="chip" type="button" data-filter="sat" aria-pressed="false">Saturday</button>
         <button class="chip" type="button" data-filter="sun" aria-pressed="false">Sunday</button>
         <button class="chip" type="button" data-filter="n" aria-pressed="false">Due north</button>
+        <button class="chip" type="button" data-filter="sport" aria-pressed="false" hidden>Sport crags</button>
         <button class="chip" type="button" data-filter="all" aria-pressed="false">All 100</button>
       </div>
       <p class="list-kicker" id="list-kicker"></p>
@@ -106,7 +120,11 @@
   <script src="data.js"></script>
   <script src="extras.js"></script>
   <script src="more.js"></script>
+  <script src="dolomites.js"></script>
+  <script src="dolomites-more.js"></script>
+  <script src="dolomites-sport.js"></script>
   <script src="logistics.js"></script>
+  <script src="dolomites-logistics.js"></script>
   <script src="score.js"></script>
   <script src="media-map.js"></script>
   <script src="beta.js"></script>

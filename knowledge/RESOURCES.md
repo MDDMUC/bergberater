@@ -21,6 +21,10 @@ Live sources. Prefer these over memory.
 - alpartig.com (trip reports): https://alpartig.com
 - topoguide.de: https://www.topoguide.de
 - **This catalog's public topo + map links:** [`TOPOS.md`](TOPOS.md)
+- **Dolomites sources:** [`DOLOMITES-SOURCES.md`](DOLOMITES-SOURCES.md)
+- **Dolomites topos:** [`DOLOMITES-TOPOS.md`](DOLOMITES-TOPOS.md)
+- Camptocamp: https://www.camptocamp.org
+- guidedolomiti bolted MSL: https://www.guidedolomiti.com/en/multi-pitch-bolted-routes/
 
 ## Lifts (check hours on the day)
 

@@ -41,7 +41,9 @@
   }
 
   window.downloadRoutePdf = async function (id) {
-    const raw = (window.ROUTES || []).find((r) => r.id === id);
+    const raw = (window.ROUTES || [])
+      .concat(window.DOLOMITES_ROUTES || [])
+      .find((r) => r.id === id);
     if (!raw || !window.jspdf) return;
     const lang = localStorage.getItem("sx-lang") === "de" ? "de" : "en";
     const ui = window.I18N[lang];

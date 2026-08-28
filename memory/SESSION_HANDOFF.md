@@ -1,6 +1,8 @@
 # Session handoff
 
-**Current focus:** Heat weekend **Sat 15 + Sun 16 August 2026**. Home **Bad Tölz**. Grade lock: max UIAA 6, only a few pitches at 6. Recommendations: **max 10 pitches**.
+**Current focus:** Two search areas on the site. **Home Alps** (Bad Tölz, unchanged) and **Dolomites** (`#/dolomites`) — named MSL **plus packed sport crags** (chip **Sport crags**). Drive filter off. Grade lock still max UIAA 6, few pitches at 6, max 10 pitches.
+
+Antonio/Martin trip to the Dolomites is **soon, dates not locked**. No trip file yet.
 
 ## Tell the user first
 
@@ -14,7 +16,7 @@ Kaiser *Nordwandliebe* and Kampenwand stay in the pool but are no closer than fr
 
 6+ lines (*Tirol Plaisir*, *Alpspitz-Plaisir*, *Möwe Jonathan*) stay as **over grade**.
 
-Site: https://strawberry-express.vercel.app — **101 routes**, home shows **top matches by %** plus pinned user picks. Favorites: Martin / Antonia via `/api/picks` + Vercel Blob.
+Site: https://strawberry-express.vercel.app — **101 Home Alps** routes plus **109 Dolomites** cards (MSL + 23 sport crags). Region switch under the brand: Home Alps · Bad Tölz vs Dolomites. Dolomites-only chip: **Sport crags**. Favorites: Martin / Antonia via `/api/picks` + Vercel Blob.
 
 ## Topos
 
@@ -32,10 +34,11 @@ Flag: `userSelected: true` on the route object. Renders a leaf-green star on the
 
 ## If they message next
 
-1. Confirm live after deploy — Nodlsuppn tile, Dacherl landing star, Rampen-Rippe / Ostler / Silenzio / BW3 still sharp.
-2. Lock Dacherl Weg grade + pitches if they have a book.
-3. Confirm lead grade — it splits Seebenwände / Alpspitz-Plaisir vs BW3 / Geiselstein / Hosentöter.
-4. Re-check Sunday morning weather. Alpspitze: last Bahn, B13 / Walchensee.
+1. Confirm the Dolomites region switch live after deploy (`#/dolomites`). Drive column becomes Approach. Alps `#/` must still be Tölz. Sport crags chip only in Dolomites.
+2. Lock trip **dates** and a valley base (Cortina vs Corvara/Sella vs Misurina) before writing a trip brief.
+3. More public raster topos: ramellasergio Cinque Torri sketches linked; Kostner hut photos in; guidedolomiti webps 403.
+4. Gino Bellumat is **6a+ obl** (partial over grade). In-band Vallon: *Le Mani della Guida*, *Ercole*, *Palestra del Lago #3*.
+5. Confirm whether Antonio is a different partner from Antonia in the app.
 
 ## Do not
 

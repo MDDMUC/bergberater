@@ -9,6 +9,7 @@
   const chips = () => document.querySelectorAll(".chip[data-filter]");
   const PICKS_KEY = "sx-picks-v2";
   const WHO_KEY = "sx-who";
+  const REGION_KEY = "sx-region";
   const PEOPLE = ["martin", "antonia"];
   const NAMES = { martin: "Martin", antonia: "Antonia" };
   let who = localStorage.getItem(WHO_KEY) === "antonia" ? "antonia" : "martin";
@@ -19,15 +20,69 @@
   };
   let filter = "top";
   let lang = localStorage.getItem("sx-lang") === "de" ? "de" : "en";
+  let region = localStorage.getItem(REGION_KEY) === "dolomites" ? "dolomites" : "alps";
   let map, markersLayer;
+
+  function isDolo() {
+    return region === "dolomites";
+  }
+
+  function catalog() {
+    return isDolo() ? window.DOLOMITES_ROUTES || [] : window.ROUTES || [];
+  }
+
+  function allRoutes() {
+    return (window.ROUTES || []).concat(window.DOLOMITES_ROUTES || []);
+  }
+
+  function findRoute(id) {
+    return allRoutes().find((x) => x.id === id);
+  }
+
+  function selection() {
+    return isDolo() ? window.SELECTION_DOLOMITES || window.SELECTION : window.SELECTION;
+  }
+
+  function routeHref(id) {
+    const r = findRoute(id);
+    if (r && r.region === "dolomites") return `#/dolomites/${id}`;
+    if (isDolo() && (window.DOLOMITES_ROUTES || []).some((x) => x.id === id)) return `#/dolomites/${id}`;
+    return `#/${id}`;
+  }
+
+  function listHref() {
+    return isDolo() ? "#/dolomites" : "#/";
+  }
+
+  function parseHash() {
+    const hash = location.hash.replace(/^#\/?/, "");
+    if (!hash || hash === "map") return { view: "list", region: "alps" };
+    if (hash === "likes" || hash === "favorites") return { view: "likes", region };
+    if (hash === "dolomites") return { view: "list", region: "dolomites" };
+    if (hash.startsWith("dolomites/")) {
+      const rest = hash.slice("dolomites/".length);
+      if (!rest || rest === "map") return { view: "list", region: "dolomites" };
+      if (rest === "likes" || rest === "favorites") return { view: "likes", region: "dolomites" };
+      return { view: "detail", region: "dolomites", id: rest };
+    }
+    return { view: "detail", region: "alps", id: hash };
+  }
+
+  function setRegion(next, navigate) {
+    region = next === "dolomites" ? "dolomites" : "alps";
+    localStorage.setItem(REGION_KEY, region);
+    document.body.classList.toggle("region-dolomites", isDolo());
+    if (navigate) location.hash = listHref();
+  }
 
   function t() {
     return window.I18N[lang];
   }
 
   function localized(r) {
+    const nested = lang === "de" && r.de ? r.de : {};
     const over = (window.ROUTE_I18N[lang] || {})[r.id] || {};
-    return Object.assign({}, r, over);
+    return Object.assign({}, r, nested, over);
   }
 
   function protClass(p) {
@@ -165,7 +220,8 @@
     }
     if (nav) {
       nav.setAttribute("aria-label", `${ui.likesNav} (${n})`);
-      nav.setAttribute("aria-current", location.hash.replace(/^#\/?/, "") === "likes" ? "page" : "false");
+      const h = location.hash.replace(/^#\/?/, "");
+      nav.setAttribute("aria-current", h === "likes" || h === "dolomites/likes" ? "page" : "false");
     }
   }
 
@@ -328,7 +384,7 @@
   function jamHTML(id) {
     const ui = t();
     const c = crowd(id);
-    const dayKey = window.ROUTES.find((r) => r.id === id)?.day === "sun" ? "sun" : "sat";
+    const dayKey = findRoute(id)?.day === "sun" ? "sun" : "sat";
     const parties = c[dayKey];
     const berries = Array.from({ length: 5 }, (_, i) =>
       `<span class="berry-dot${i < parties ? " on" : ""}"></span>`
@@ -401,7 +457,7 @@
 
   function scoredPool() {
     const score = window.scoreAll || ((routes) => (routes || []).map((r) => ({ r, match: { total: 0, parts: {} } })));
-    return score(window.ROUTES);
+    return score(catalog(), selection());
   }
 
   function isUserSelected(r) {
@@ -409,7 +465,7 @@
   }
 
   function userSelectedRoutes() {
-    return (window.ROUTES || []).filter(isUserSelected);
+    return catalog().filter(isUserSelected);
   }
 
   function userPickMark() {
@@ -424,6 +480,7 @@
     if (filter === "sat") rows = rows.filter((x) => x.r.day === "sat" && recommendable(x));
     else if (filter === "sun") rows = rows.filter((x) => x.r.day === "sun" && recommendable(x));
     else if (filter === "n") rows = rows.filter((x) => northish(x.r.aspect) && recommendable(x));
+    else if (filter === "sport") rows = rows.filter((x) => x.r.sportCrag && recommendable(x));
     else if (filter === "all") rows = rows.slice();
     else rows = rows.filter(recommendable);
     const cap = window.SELECTION && window.SELECTION.topN ? window.SELECTION.topN : 12;
@@ -440,7 +497,9 @@
   }
 
   function matchFor(raw) {
-    return raw.match || (window.matchScore ? window.matchScore(raw) : { total: 0, parts: {} });
+    if (raw.match) return raw.match;
+    const sel = raw.region === "dolomites" ? window.SELECTION_DOLOMITES : window.SELECTION;
+    return window.matchScore ? window.matchScore(raw, sel) : { total: 0, parts: {} };
   }
 
   function paintListKicker() {
@@ -448,10 +507,14 @@
     if (!el) return;
     const ui = t();
     const n = visibleRoutes().length;
+    const allN = catalog().length;
     const label = ui.filters[filter] || filter;
-    if (filter === "all") el.textContent = ui.listKickerAll;
-    else if (filter === "top") el.textContent = ui.listKickerTop.replace("{n}", String(n));
-    else el.textContent = ui.listKickerFilter.replace("{n}", String(n)).replace("{filter}", label);
+    const topTpl = isDolo() ? ui.listKickerTopDolo : ui.listKickerTop;
+    const allTpl = isDolo() ? ui.listKickerAllDolo : ui.listKickerAll;
+    const filterTpl = isDolo() ? ui.listKickerFilterDolo : ui.listKickerFilter;
+    if (filter === "all") el.textContent = allTpl.replace("{all}", String(allN));
+    else if (filter === "top") el.textContent = topTpl.replace("{n}", String(n)).replace("{all}", String(allN));
+    else el.textContent = filterTpl.replace("{n}", String(n)).replace("{filter}", label);
   }
 
   function peopleChips(id) {
@@ -472,7 +535,7 @@
           : "";
     const longTag = match.tooLong ? `<span class="tag over">${ui.tooLong}</span>` : "";
     return `
-      <a class="card${isUserSelected(raw) ? " card-user-pick" : ""}" href="#/${raw.id}">
+      <a class="card${isUserSelected(raw) ? " card-user-pick" : ""}" href="${routeHref(raw.id)}">
         <div class="card-top">
           <div class="meta">
             <span class="tag ${raw.day}">${r.dayLabel}</span>
@@ -480,7 +543,9 @@
             <span class="tag ${protClass(raw.protection)}">${protLabel(raw.protection)}</span>
             ${over}
             ${longTag}
-            ${window.ebikeHelps && window.ebikeHelps(raw.id) ? `<span class="tag ebike">${ui.ebikeTag}</span>` : ""}
+            ${!isDolo() && window.ebikeHelps && window.ebikeHelps(raw.id) ? `<span class="tag ebike">${ui.ebikeTag}</span>` : ""}
+            ${raw.lift ? `<span class="tag ebike">${ui.liftTag}</span>` : ""}
+            ${raw.sportCrag ? `<span class="tag ebike">${ui.sportTag}</span>` : ""}
             ${isUserSelected(raw) ? `<span class="tag user-pick">${userPickMark()}${ui.userPick}</span>` : ""}
           </div>
           <span class="match-rank" title="${ui.match}">${match.total}<small>%</small></span>
@@ -489,7 +554,7 @@
         <p class="wall">${raw.wall} · ${raw.massif}</p>
         ${withPeople ? peopleChips(raw.id) : ""}
         <dl class="stats">
-          <div><dt>${ui.drive}</dt><dd>${raw.drive}</dd></div>
+          <div><dt>${raw.region === "dolomites" || isDolo() ? ui.approachFrom : ui.drive}</dt><dd>${raw.drive}</dd></div>
           <div><dt>${ui.grade}</dt><dd>${raw.grade}</dd></div>
           <div><dt>${ui.pitches}</dt><dd>${raw.pitches}</dd></div>
           <div><dt>${ui.day}</dt><dd>${raw.day === "sat" ? ui.saturday : ui.sunday}</dd></div>
@@ -510,12 +575,15 @@
       aspect: ui.matchAspect,
       grade: ui.matchGrade,
       drive: ui.matchDrive,
+      approach: ui.matchApproach,
       protection: ui.matchProt,
       style: ui.matchStyle,
       day: ui.matchDay,
       ebike: ui.matchEbike
     };
-    const rows = Object.keys(labels)
+    const keys = m.parts ? Object.keys(m.parts) : Object.keys(labels);
+    const rows = keys
+      .filter((k) => labels[k] && m.parts && k in m.parts)
       .map((k) => {
         const v = (m.parts && m.parts[k]) || 0;
         return `<div class="match-row"><span>${labels[k]}</span><span>${v}%</span><i style="width:${v}%"></i></div>`;
@@ -543,12 +611,12 @@
         <div class="detail-actions">
           ${navButtons(raw.id)}
           <button type="button" class="pdf-btn" data-pdf="${raw.id}">${ui.pdf}</button>
-          <a class="back" href="#/">${ui.back}</a>
+          <a class="back" href="${listHref()}">${raw.region === "dolomites" ? ui.doloBack : ui.back}</a>
         </div>
       </div>
       <div id="detail-map" class="map-frame map-frame-sm" role="region"></div>
       ${parkingBlock(raw.id)}
-      ${ebikeBlock(raw.id)}
+      ${raw.region === "dolomites" ? "" : ebikeBlock(raw.id)}
       ${jamHTML(raw.id)}
       ${betaHTML(raw.id)}
       <section class="block media topo-block" data-zoom-set>
@@ -577,7 +645,7 @@
       </section>
       ${matchBars(raw)}
       <dl class="factgrid">
-        <div class="fact"><dt>${ui.driveFrom}</dt><dd>${raw.drive}</dd></div>
+        <div class="fact"><dt>${raw.region === "dolomites" ? ui.approachFrom : ui.driveFrom}</dt><dd>${raw.drive}</dd></div>
         <div class="fact"><dt>${ui.via}</dt><dd>${r.via || raw.via}</dd></div>
         <div class="fact"><dt>${ui.aspect}</dt><dd>${raw.aspect}</dd></div>
         <div class="fact"><dt>${ui.grade}</dt><dd>${raw.grade}</dd></div>
@@ -633,13 +701,13 @@
     const ui = t();
     const pts = [];
     visibleRoutes().forEach((raw) => {
-      const c = window.ROUTE_COORDS[raw.id];
+      const c = window.ROUTE_COORDS[raw.id] || (raw.lat != null ? { lat: raw.lat, lng: raw.lng } : null);
       if (!c) return;
       const r = localized(raw);
       pts.push([c.lat, c.lng]);
       const m = L.marker([c.lat, c.lng], { icon: berryIcon() }).addTo(markersLayer);
       m.bindPopup(
-        `<strong>${raw.name}</strong><br>${raw.wall}<br>${raw.grade}<br><a href="#/${raw.id}">${ui.openRoute}</a>`
+        `<strong>${raw.name}</strong><br>${raw.wall}<br>${raw.grade}<br><a href="${routeHref(raw.id)}">${ui.openRoute}</a>`
       );
       m.on("click", () => m.openPopup());
     });
@@ -661,7 +729,8 @@
     const el = document.getElementById("detail-map");
     if (!el || !window.L) return;
     const Lset = logistics(id);
-    const start = (Lset && Lset.start) || window.ROUTE_COORDS[id];
+    const r = findRoute(id);
+    const start = (Lset && Lset.start) || window.ROUTE_COORDS[id] || (r && r.lat != null ? { lat: r.lat, lng: r.lng, name: r.wall } : null);
     const park = Lset && Lset.parking;
     if (!start && !park) return;
     const mini = L.map(el, { scrollWheelZoom: false, zoomControl: false, attributionControl: false });
@@ -686,32 +755,66 @@
 
   function applyChrome() {
     const ui = t();
+    const dolo = isDolo();
     document.documentElement.lang = ui.htmlLang;
-    document.title = ui.title;
-    document.getElementById("brand-home").setAttribute("aria-label", ui.homeAria);
-    document.getElementById("eyebrow").textContent = ui.eyebrow;
-    document.getElementById("h1a").textContent = ui.h1a;
-    document.getElementById("h1b").textContent = ui.h1b;
-    document.getElementById("lede").innerHTML = ui.lede;
-    document.getElementById("weather-kicker").textContent = ui.weatherKicker;
-    document.getElementById("weather-p1").textContent = ui.weatherP1;
-    document.getElementById("weather-p2").textContent = ui.weatherP2;
+    document.body.classList.toggle("region-dolomites", dolo);
+    document.title = dolo ? ui.doloTitle : ui.title;
+    const brand = document.getElementById("brand-home");
+    brand.setAttribute("aria-label", ui.homeAria);
+    brand.setAttribute("href", listHref());
+    document.getElementById("eyebrow").textContent = dolo ? ui.doloEyebrow : ui.eyebrow;
+    document.getElementById("h1a").textContent = dolo ? ui.doloH1a : ui.h1a;
+    document.getElementById("h1b").textContent = dolo ? ui.doloH1b : ui.h1b;
+    document.getElementById("lede").innerHTML = dolo ? ui.doloLede : ui.lede;
+    document.getElementById("weather-kicker").textContent = dolo ? ui.doloWeatherKicker : ui.weatherKicker;
+    document.getElementById("weather-p1").textContent = dolo ? ui.doloWeatherP1 : ui.weatherP1;
+    document.getElementById("weather-p2").textContent = dolo ? ui.doloWeatherP2 : ui.weatherP2;
     paintPair();
-    document.getElementById("map-title").textContent = ui.mapTitle;
-    document.getElementById("map-hint").textContent = ui.mapHint;
-    document.getElementById("footer").textContent = ui.footer;
+    document.getElementById("map-title").textContent = dolo ? ui.doloMapTitle : ui.mapTitle;
+    document.getElementById("map-hint").textContent = dolo ? ui.doloMapHint : ui.mapHint;
+    document.getElementById("footer").textContent = dolo ? ui.doloFooter : ui.footer;
     document.getElementById("filters").setAttribute("aria-label", ui.filterAria);
+    if (!dolo && filter === "sport") filter = "top";
+    const allN = catalog().length;
     chips().forEach((btn) => {
-      btn.textContent = ui.filters[btn.dataset.filter];
+      let label = ui.filters[btn.dataset.filter];
+      if (btn.dataset.filter === "all") label = `${ui.filters.all} ${allN}`;
+      btn.textContent = label;
       btn.setAttribute("aria-pressed", String(btn.dataset.filter === filter));
+      if (btn.dataset.filter === "sport") btn.hidden = !dolo;
     });
     document.querySelectorAll("[data-lang]").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });
     const whoSwitch = document.getElementById("who-switch");
     if (whoSwitch) whoSwitch.setAttribute("aria-label", ui.whoAria);
+    const regionSwitch = document.getElementById("region-switch");
+    if (regionSwitch) regionSwitch.setAttribute("aria-label", ui.regionAria);
+    document.querySelectorAll("[data-region]").forEach((btn) => {
+      const on = btn.dataset.region === region;
+      btn.setAttribute("aria-pressed", String(on));
+      const kicker = btn.querySelector(".region-kicker");
+      const name = btn.querySelector(".region-name");
+      const meta = btn.querySelector(".region-meta");
+      if (kicker) kicker.textContent = ui.regionKicker;
+      if (btn.dataset.region === "dolomites") {
+        if (name) name.textContent = ui.regionDolo;
+        if (meta) meta.textContent = ui.regionDoloMeta;
+      } else {
+        if (name) name.textContent = ui.regionAlps;
+        if (meta) meta.textContent = ui.regionAlpsMeta;
+      }
+    });
     paintLikesNav();
     paintWho();
+  }
+
+  function defaultPair() {
+    const scored = scoredPool();
+    const recommendable = (x) => x.r.overGrade !== true && !(x.match && x.match.tooLong);
+    const sat = scored.find((x) => x.r.day === "sat" && recommendable(x) && !x.r.sportCrag);
+    const sun = scored.find((x) => x.r.day === "sun" && recommendable(x) && !x.r.sportCrag && (!sat || x.r.id !== sat.r.id));
+    return { sat: sat && sat.r, sun: sun && sun.r };
   }
 
   function paintPair() {
@@ -719,7 +822,24 @@
     const ui = t();
     const picks = userSelectedRoutes();
     pair.classList.toggle("has-pick", picks.length > 0);
-    const satSun = `
+    let satSun;
+    if (isDolo()) {
+      const d = defaultPair();
+      const sat = d.sat;
+      const sun = d.sun;
+      satSun = `
+      <a href="${sat ? routeHref(sat.id) : listHref()}">
+        <div class="kicker" id="sat-kicker">${ui.saturday}${sat ? " · " + ui.topMatch : ""}</div>
+        <h2>${sat ? sat.name : "—"}</h2>
+        <p id="sat-blurb">${sat ? `${sat.wall} · ${sat.drive} · ${sat.grade}` : ""}</p>
+      </a>
+      <a href="${sun ? routeHref(sun.id) : listHref()}">
+        <div class="kicker" id="sun-kicker">${ui.sunday}${sun ? " · " + ui.topMatch : ""}</div>
+        <h2>${sun ? sun.name : "—"}</h2>
+        <p id="sun-blurb">${sun ? `${sun.wall} · ${sun.drive} · ${sun.grade}` : ""}</p>
+      </a>`;
+    } else {
+      satSun = `
       <a href="#/rotspitz">
         <div class="kicker" id="sat-kicker">${ui.satKicker}</div>
         <h2>Hosentöter</h2>
@@ -730,9 +850,10 @@
         <h2>Buchstein Nordkante</h2>
         <p id="sun-blurb">${ui.sunBlurb}</p>
       </a>`;
+    }
     const pickTiles = picks
       .map(
-        (r) => `<a class="user-pick-tile" href="#/${r.id}">
+        (r) => `<a class="user-pick-tile" href="${routeHref(r.id)}">
         <div class="kicker user-pick-kicker">${userPickMark()}${ui.userPick}</div>
         <h2>${r.name}</h2>
         <p>${r.wall} · ${r.drive} · ${r.grade}</p>
@@ -780,11 +901,14 @@
   }
 
   function showDetail(id) {
-    const r = window.ROUTES.find((x) => x.id === id);
+    const r = findRoute(id);
     if (!r) {
       showList();
       return;
     }
+    if (r.region === "dolomites") region = "dolomites";
+    else region = "alps";
+    localStorage.setItem(REGION_KEY, region);
     list.classList.add("hidden");
     pair.classList.add("hidden");
     mapBox.classList.add("hidden");
@@ -803,7 +927,7 @@
 
   function picksHTML() {
     const ui = t();
-    const byId = Object.fromEntries(window.ROUTES.map((r) => [r.id, r]));
+    const byId = Object.fromEntries(allRoutes().map((r) => [r.id, r]));
     const liked = likedUnion().map((id) => byId[id]).filter(Boolean);
     const rejected = rejectedUnion().map((id) => byId[id]).filter(Boolean);
     const likedCards = liked.length
@@ -813,15 +937,16 @@
       ? `<ul class="picks-pass">${rejected
           .map((raw) => {
             const passers = whoRejected(raw.id).map((p) => NAMES[p]).join(" · ");
-            return `<li><a href="#/${raw.id}">${raw.name}</a><span>${raw.grade} · ${passers}</span>${voteButtons(raw.id)}</li>`;
+            return `<li><a href="${routeHref(raw.id)}">${raw.name}</a><span>${raw.grade} · ${passers}</span>${voteButtons(raw.id)}</li>`;
           })
           .join("")}</ul>`
       : `<p class="picks-empty">${ui.rejectedEmpty}</p>`;
-    const allRows = window.ROUTES.map((raw) => {
+    const allRows = allRoutes().map((raw) => {
+      const tag = raw.region === "dolomites" ? ui.regionDoloTag : ui.regionAlpsTag;
       return `<li class="picks-row">
-        <a href="#/${raw.id}">
+        <a href="${routeHref(raw.id)}">
           <strong>${raw.name}</strong>
-          <span>${raw.wall} · ${raw.grade}</span>
+          <span><span class="region-tag${raw.region === "dolomites" ? " dolomites" : ""}">${tag}</span> ${raw.wall} · ${raw.grade}</span>
           ${peopleChips(raw.id)}
         </a>
         ${voteButtons(raw.id)}
@@ -832,7 +957,7 @@
         <p class="eyebrow">${ui.likesNav} · ${NAMES[who]}</p>
         <h1>${ui.likesTitle}</h1>
         <p class="lede">${ui.likesHint}</p>
-        <a class="back" href="#/">${ui.back}</a>
+        <a class="back" href="${listHref()}">${isDolo() ? ui.doloBack : ui.back}</a>
       </div>
       ${likedCards}
       <h2>${ui.rejectedTitle}</h2>
@@ -869,10 +994,14 @@
   }
 
   function route() {
-    const hash = location.hash.replace(/^#\/?/, "");
-    if (!hash || hash === "map") showList();
-    else if (hash === "likes" || hash === "favorites") showPicks();
-    else showDetail(hash);
+    const parsed = parseHash();
+    if (parsed.region) {
+      region = parsed.region;
+      localStorage.setItem(REGION_KEY, region);
+    }
+    if (parsed.view === "likes") showPicks();
+    else if (parsed.view === "detail") showDetail(parsed.id);
+    else showList();
   }
 
   function setLang(next) {
@@ -905,7 +1034,8 @@
   pullParty().then(route);
   setInterval(() => {
     pullParty().then(() => {
-      if (location.hash.replace(/^#\/?/, "") === "likes") {
+      const h = location.hash.replace(/^#\/?/, "");
+      if (h === "likes" || h === "dolomites/likes") {
         const y = window.scrollY;
         picksEl.innerHTML = picksHTML();
         bindVotes(picksEl, async () => {

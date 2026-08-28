@@ -15,7 +15,7 @@ ctx = ssl.create_default_context()
 UA = "Mozilla/5.0 (compatible; StrawberryExpress/1.0)"
 
 urls = set()
-for name in ("data.js", "extras.js"):
+for name in ("data.js", "extras.js", "more.js", "dolomites.js", "dolomites-more.js"):
     text = (WEB / name).read_text(encoding="utf-8")
     urls.update(re.findall(r"https://[^\"'\s]+", text))
 

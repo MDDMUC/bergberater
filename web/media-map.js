@@ -40,7 +40,13 @@ window.MEDIA_MAP = {
   "https://www.geiselstein.com/uploads/8/4/4/0/84402202/2023-07-08-04a_orig.jpg": "assets/topos/rampen-rippe-overview.jpg",
   "https://www.geiselstein.com/uploads/8/4/4/0/84402202/2023-06-25-43a_orig.jpg": "assets/topos/lebe-deinen-traum-wall.jpg",
   "https://www.geiselstein.com/uploads/8/4/4/0/84402202/dsc07800a_orig.jpg": "assets/topos/buchstein-south-overview.jpg",
-  "https://wetterstein-bergfuehrer.de/wp-content/uploads/2023/08/alpspitze_nodlwand_nodlsuppn_topo.pdf": "assets/topos/nodlsuppn-topo.jpg"
+  "https://wetterstein-bergfuehrer.de/wp-content/uploads/2023/08/alpspitze_nodlwand_nodlsuppn_topo.pdf": "assets/topos/nodlsuppn-topo.jpg",
+  "https://rifugiokostner.it/files/vallon_action/climbing_sportivo/bastionata_dei_camosci/via_arrampicata_bastionata_dei_camosci_gruppo_del_sella.jpg": "assets/topos/dolomites/06e85a8afa9a.jpg",
+  "https://rifugiokostner.it/files/vallon_action/climbing_sportivo/pala_del_rifugio/via_arrampicata_pala_delle_guide_parete_nord_gruppo_del_sella.jpg": "assets/topos/dolomites/707278baa206.jpg",
+  "https://rifugiokostner.it/files/vallon_action/climbing_sportivo/boe_cliff/via_arrampicata_palestra_del_lago_gruppo_del_sella.jpg": "assets/topos/dolomites/65c1f7d22889.jpg",
+  "https://rifugiokostner.it/files/vallon_action/climbing_sportivo/pala_del_rifugio/via_arrampicata_pala_delle_guide_parete_est_gruppo_del_sella.jpg": "assets/topos/dolomites/40efacd23b6b.jpg",
+  "https://www.summitpost.org/images/original/874092.jpg": "assets/topos/dolomites/7a39e67300f8.jpg",
+  "https://www.summitpost.org/via-ghedina-on-torre-luisa-topo/874092": "assets/topos/dolomites/7a39e67300f8.jpg"
 };
 
 /* bergsteigen.com paywall previews — never show these as a topo. */

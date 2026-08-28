@@ -33,9 +33,9 @@ You:  "hot weekend, north-facing multi-pitch, 2 hours, moderate"
 | Path | Purpose |
 |------|---------|
 | `profile/` | Climber source of truth (home, grades, gear) |
-| `destinations/` | Areas we track (`INDEX.md`, `areas/`) |
+| `destinations/` | Areas we track (`INDEX.md`, `areas/`, Dolomites index) |
 | `routes/` | One card per named line (`INDEX.md`, `01`–`10`) |
-| `web/` | Public site (`index.html`, tokens, logo) |
+| `web/` | Public site (`index.html`, tokens, logo, Dolomites catalog) |
 | `design-system/` | Brand tokens, principles, logo |
 | `trips/` | Dated weekend / day briefs |
 | `knowledge/` | Method, resources, safety, drive times |

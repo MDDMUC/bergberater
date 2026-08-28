@@ -2,6 +2,7 @@
    weekend, max UIAA 6, north shade, well-protected multi-pitch). */
 window.SELECTION = {
   home: "Bad Tölz",
+  region: "alps",
   maxDriveMin: 120,
   sweetDriveMin: 40,
   maxGrade: 6,
@@ -21,8 +22,33 @@ window.SELECTION = {
   }
 };
 
+/* Dolomites trip area: same grade / pitch / shade / protection locks.
+   Drive from Tölz is not a filter. Approach (walk from parking or lift) replaces e-bike. */
+window.SELECTION_DOLOMITES = {
+  home: "Dolomites",
+  region: "dolomites",
+  maxDriveMin: null,
+  sweetDriveMin: null,
+  maxGrade: 6,
+  preferGradeLo: 4,
+  preferGradeHi: 5.5,
+  heat: true,
+  maxPitches: 10,
+  topN: 12,
+  weights: {
+    aspect: 28,
+    grade: 24,
+    protection: 22,
+    style: 12,
+    day: 6,
+    approach: 8
+  }
+};
+
 (function () {
-  const W = window.SELECTION.weights;
+  function selOf(sel) {
+    return sel || window.SELECTION;
+  }
 
   function parseDriveMin(drive) {
     if (!drive) return 90;
@@ -84,9 +110,9 @@ window.SELECTION = {
     return 6;
   }
 
-  function overPitchCap(r) {
+  function overPitchCap(r, sel) {
     const n = parsePitches(r);
-    const cap = window.SELECTION.maxPitches || 10;
+    const cap = (selOf(sel).maxPitches) || 10;
     return n > cap;
   }
 
@@ -116,25 +142,39 @@ window.SELECTION = {
     return 40;
   }
 
-  function gradeScore(r, uiaa) {
+  function gradeScore(r, uiaa, sel) {
+    const S = selOf(sel);
     if (r.overGrade === true) return 8;
-    if (uiaa > window.SELECTION.maxGrade + 0.05) return 12;
+    if (uiaa > S.maxGrade + 0.05) return 12;
     if (r.overGrade === "partial") return 55;
-    const lo = window.SELECTION.preferGradeLo;
-    const hi = window.SELECTION.preferGradeHi;
+    const lo = S.preferGradeLo;
+    const hi = S.preferGradeHi;
     if (uiaa >= lo && uiaa <= hi) return 100;
     if (uiaa < lo) return 78 - Math.min(24, (lo - uiaa) * 14);
-    if (uiaa <= window.SELECTION.maxGrade) return 86 - (uiaa - hi) * 18;
+    if (uiaa <= S.maxGrade) return 86 - (uiaa - hi) * 18;
     return 20;
   }
 
-  function driveScore(min) {
-    const cap = window.SELECTION.maxDriveMin;
-    const sweet = window.SELECTION.sweetDriveMin;
+  function driveScore(min, sel) {
+    const S = selOf(sel);
+    const cap = S.maxDriveMin;
+    const sweet = S.sweetDriveMin;
+    if (cap == null) return 70;
     if (min <= sweet) return 100;
     if (min <= 70) return 100 - ((min - sweet) / (70 - sweet)) * 24;
     if (min <= cap) return Math.max(32, 76 - ((min - 70) / (cap - 70)) * 44);
     return Math.max(8, 28 - (min - cap) / 4);
+  }
+
+  function approachScore(r) {
+    const min = Number.isFinite(r.approachMin)
+      ? r.approachMin
+      : parseDriveMin(r.drive || r.approach);
+    if (min <= 20) return 100;
+    if (min <= 45) return 88;
+    if (min <= 75) return 70;
+    if (min <= 120) return 48;
+    return 28;
   }
 
   function protScore(p) {
@@ -150,6 +190,7 @@ window.SELECTION = {
 
   function styleScore(r, pitchN) {
     if (String(r.protection).includes("via-ferrata")) return 10;
+    if (r.sportCrag) return 88;
     if (pitchN >= 3) return 100;
     if (pitchN === 2) return 78;
     return 28;
@@ -169,6 +210,7 @@ window.SELECTION = {
   }
 
   function dayScore(r, pitchN, height) {
+    if (r.sportCrag) return r.day === "sun" ? 100 : 70;
     const long = pitchN >= 8 || height >= 280;
     const short = pitchN <= 4 || (height > 0 && height <= 120);
     if (r.day === "sat") return long ? 100 : short ? 62 : 84;
@@ -176,51 +218,55 @@ window.SELECTION = {
     return 70;
   }
 
-  function weighted(parts) {
+  function weighted(parts, sel) {
+    const W = selOf(sel).weights;
     let sum = 0;
     let wsum = 0;
     Object.keys(W).forEach((k) => {
-      sum += (parts[k] / 100) * W[k];
+      sum += ((parts[k] || 0) / 100) * W[k];
       wsum += W[k];
     });
     return Math.round((sum / wsum) * 100);
   }
 
-  window.matchScore = function matchScore(r) {
+  window.matchScore = function matchScore(r, sel) {
+    const S = selOf(sel);
+    const W = S.weights;
     const min = r.driveMin || parseDriveMin(r.drive);
     const uiaa = r.gradeUiaa || parseUiaa(r.grade);
     const pitchN = parsePitches(r);
     const height = parseHeight(r.pitches);
     const parts = {
       aspect: aspectScore(r.aspect),
-      grade: gradeScore(r, uiaa),
-      drive: driveScore(min),
+      grade: gradeScore(r, uiaa, S),
       protection: protScore(r.protection),
       style: styleScore(r, pitchN),
-      day: dayScore(r, pitchN, height),
-      ebike: ebikeScore(r)
+      day: dayScore(r, pitchN, height)
     };
-    let total = weighted(parts);
-    if (window.SELECTION.heat && aspectScore(r.aspect) <= 10) total = Math.min(total, 38);
+    if ("drive" in W) parts.drive = driveScore(min, S);
+    if ("ebike" in W) parts.ebike = ebikeScore(r);
+    if ("approach" in W) parts.approach = approachScore(r);
+    let total = weighted(parts, S);
+    if (S.heat && aspectScore(r.aspect) <= 10) total = Math.min(total, 38);
     if (r.overGrade === true) total = Math.min(total, 42);
-    if (overPitchCap(r)) total = Math.min(total, 36);
+    if (overPitchCap(r, S)) total = Math.min(total, 36);
     return {
       total,
       parts,
       driveMin: Math.round(min),
       uiaa: Math.round(uiaa * 10) / 10,
       pitches: pitchN,
-      tooLong: overPitchCap(r)
+      tooLong: overPitchCap(r, S)
     };
   };
 
   window.pitchCount = parsePitches;
   window.overPitchCap = overPitchCap;
 
-  window.scoreAll = function scoreAll(routes) {
+  window.scoreAll = function scoreAll(routes, sel) {
     return (routes || window.ROUTES)
       .map((r) => {
-        const match = window.matchScore(r);
+        const match = window.matchScore(r, sel);
         return { r, match };
       })
       .sort((a, b) => b.match.total - a.match.total || (a.r.rank || 99) - (b.r.rank || 99));
