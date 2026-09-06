@@ -83,3 +83,10 @@ Locks. Do not contradict without an explicit user override.
 - Via ferrata is not the pick.
 - No Vertical Life / Panico / Scoiattoli paid topos. No bergsteigen PRO blurs. Empty tile if no honest public topo.
 - Home remains Bad Tölz. Dolomites is a trip, not a new home.
+
+## 2026-09-06 — Conz *Dolomiti New Age* (purchased) allowed in private app
+
+- User purchased Alessio Conz / Versante Sud *Dolomiti New Age* (2020). Phone photos of that book may be stored under `web/assets/topos/dolomites/guidebook/conz-new-age/` and wired into Dolomites cards (`web/dolomites-conz.js`).
+- This does **not** reopen Vertical Life / Panico / Scoiattoli / bergsteigen PRO blurs.
+- Site should be password-gated before treating guidebook plates as casually shareable; obscure URL alone is weak.
+- Inventory: `inbox/guidebook/CONZ-INVENTORY.md`.

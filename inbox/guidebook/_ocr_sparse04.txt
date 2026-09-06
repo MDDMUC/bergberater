@@ -1,0 +1,92 @@
+
+==== 20260906_154541.jpg size=(1884, 4080) mode=RGB ====
+163
++e9
+(6b
+renBergsta
+ar einfachen
+
+==== 20260906_154603.jpg size=(1884, 4080) mode=RGB ====
+170
+Falzarego - Tofane - Cinque Torri
+-- rot 90 n=1 --
+-- rot 270 n=0 --
+-- rot 180 n=1 --
+
+==== 20260906_154619.jpg size=(1884, 4080) mode=RGB ====
+Falzarego -Tofane - Cinque Torri
+-- rot 90 n=1 --
+-- rot 270 n=2 --
+39
+Falzarego -Tofane- Cinque Torri
+-- rot 180 n=1 --
+
+==== 20260906_154630.jpg size=(1884, 4080) mode=RGB ====
+DES
+-- rot 90 n=0 --
+-- rot 270 n=0 --
+-- rot 180 n=1 --
+
+==== 20260906_154641.jpg size=(1884, 4080) mode=RGB ====
+180
+Falzarego- Tofane- Cinque Torri
+-- rot 90 n=1 --
+-- rot 270 n=0 --
+-- rot 180 n=1 --
+
+==== 20260906_154653.jpg size=(1884, 4080) mode=RGB ====
+5a
+5c1
+6a
+-- rot 90 n=0 --
+-- rot 270 n=0 --
+-- rot 180 n=3 --
+
+==== 20260906_154702.jpg size=(1884, 4080) mode=RGB ====
+@Fantedi Cuori(@Francesco Leardil
+ufdem
+ieg bis
+Bt, die
+chts bis
+Meter
+
+==== 20260906_154720.jpg size=(1884, 4080) mode=RGB ====
+190
+-- rot 90 n=1 --
+-- rot 270 n=1 --
+-- rot 180 n=1 --
+
+==== 20260906_154748.jpg size=(1884, 4080) mode=RGB ====
+195
+ Torri di Falzarego & Col dei Bos
+-- rot 90 n=1 --
+-- rot 270 n=0 --
+-- rot 180 n=3 --
+@ Torri di Falzarego & Col dei Bos
+SmoneGiannGaudamusMaroBrigh
+195
+
+==== 20260906_154758.jpg size=(1884, 4080) mode=RGB ====
+e9
+6a+
+-- rot 90 n=0 --
+-- rot 270 n=0 --
+-- rot 180 n=2 --
+
+==== 20260906_154808.jpg size=(1884, 4080) mode=RGB ====
+200
+-- rot 90 n=1 --
+-- rot 270 n=1 --
+-- rot 180 n=1 --
+
+==== 20260906_154855.jpg size=(1884, 4080) mode=RGB ====
+[NO TEXT enhanced]
+-- rot 90 n=0 --
+-- rot 270 n=0 --
+-- rot 180 n=0 --
+
+==== 20260906_154908.jpg size=(1884, 4080) mode=RGB ====
+[NO TEXT enhanced]
+-- rot 90 n=0 --
+-- rot 270 n=0 --
+-- rot 180 n=0 --

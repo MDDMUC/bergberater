@@ -35,6 +35,15 @@ Area cards, not pitch-by-pitch theft. Link the public crag page. Averau René De
 
 Paid: *Falesie a Cortina* (Scoiattoli), Colombetti *Dolomiten Sportklettern* — cite, do not copy.
 
+## Purchased Conz *Dolomiti New Age* (2026-09-06)
+
+User-owned Versante Sud guidebook (Alessio Conz, 2020). Private-app exception — see `memory/DECISIONS.md`.
+
+| Catalog | Folder | Script |
+|---|---|---|
+| ~61 named MSL from the shoot | `web/assets/topos/dolomites/guidebook/conz-new-age/` (`*-topo.jpg`, `*-wall.jpg`, `*-text.jpg`) | `web/dolomites-conz.js` |
+| Full map + duplicate picks | `inbox/guidebook/CONZ-INVENTORY.md` | rebuild via `inbox/guidebook/build_conz_import.py` |
+
 **Do not add**
 
 - Vertical Life app plates

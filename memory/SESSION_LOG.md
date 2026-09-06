@@ -144,3 +144,34 @@ Catalog is now 101 named cards.
 - More public raster topos
 - Antonio vs Antonia
 - Gino Bellumat 6a vs 6a+ obl conflict
+
+## 2026-09-06 — Conz Dolomiti New Age import
+
+- Unpacked `Photos-1-001 (7).zip` (197 HEIC) → JPG under `inbox/guidebook/conz-new-age-jpg/`.
+- Analyzed front→back; picked clearer duplicates. Batches 1/3/5 multimodal; 2/4 rebuilt from OCR + spot reads (first Averau hallucination discarded — shoot opens on **Brenta**).
+- Imported **61** routes into `web/dolomites-conz.js` + labeled images in `web/assets/topos/dolomites/guidebook/conz-new-age/`. Wired in `web/index.html`.
+- Inventory: `inbox/guidebook/CONZ-INVENTORY.md`. Rebuild: `inbox/guidebook/build_conz_import.py`.
+- Decision lock: purchased Conz plates allowed; VL/Panico/Scoiattoli still banned. Password gate still open.
+
+**Trip briefs written:** none.
+
+**Open:**
+- Password protection
+- Trip dates + valley base
+- Spot-check thin Brenta topo mappings
+- Deploy for production
+
+## 2026-09-06 — Password gate + Conz second pass
+
+- Password gate: `web/gate.js` + CSS; password `strawberry` (session). `index.html` starts `gate-locked`.
+- Gaps note: `memory/CONZ-GAPS.md`.
+- Second pass: full RapidOCR ledger (197 JPGs) in `inbox/guidebook/ocr-pass2-ledger.json`.
+- Closed topo gaps for Raponzolo, Brenta Alta pair; added Averau Guide, Massodi Via degli Amici, Falzarego Goldinger/Lagazuoi block (8+ lines). Merged Conz media onto Orizzonti / Bella e Monella / The Wall.
+- Catalog now **74** Conz-touched routes, **68** with topo tiles. Remaining topo gaps listed in CONZ-GAPS.
+
+**Open:** deploy; Vercel Deployment Protection; trip dates; quality pass / re-shoot 6 missing topos.
+
+## 2026-09-06 — Commit + push Conz gate
+
+- Committed password gate, Conz catalog/assets, gaps note, memory/knowledge updates.
+- Left raw zip / HEIC / working JPGs out of git (`.gitignore`).

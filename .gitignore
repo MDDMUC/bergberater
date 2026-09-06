@@ -11,3 +11,14 @@ __pycache__/
 .vercel
 .env*
 public/
+
+# Raw guidebook phone dumps (labeled assets live under web/assets/)
+Photos-*.zip
+inbox/guidebook/conz-new-age-raw/
+inbox/guidebook/conz-new-age-jpg/
+inbox/guidebook/_tmp_ocr.jpg
+inbox/guidebook/_thumb04/
+inbox/guidebook/*.heic
+*.__ocr.jpg
+*.__p2.jpg
+*.__p2r.jpg

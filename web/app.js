@@ -370,6 +370,7 @@
     if (beta && beta.topo) add(beta.topo);
     add(raw.topoImg);
     add(raw.wallImg);
+    add(raw.conzTextImg);
     return list;
   }
 

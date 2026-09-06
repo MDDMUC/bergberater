@@ -1,51 +1,37 @@
 # Session handoff
 
-**Current focus:** Two search areas on the site. **Home Alps** (Bad Tölz, unchanged) and **Dolomites** (`#/dolomites`) — named MSL **plus packed sport crags** (chip **Sport crags**). Drive filter off. Grade lock still max UIAA 6, few pitches at 6, max 10 pitches.
+**Current focus:** Conz *Dolomiti New Age* import + **password gate**. Quality pass still open (`memory/CONZ-GAPS.md`).
 
-Antonio/Martin trip to the Dolomites is **soon, dates not locked**. No trip file yet.
+Antonio/Martin Dolomites trip is **soon, dates not locked**. No trip file yet.
 
-## Tell the user first
+## Password
 
-Default pair (after the 10-pitch lock):
+Site gate password: **`strawberry`**
 
-- **Saturday:** Rotspitz *Hosentöter* (true north, 5b, 3 pitches, ~50 min). Easier: *Nebelgespenst* (5 × 4).
-- **Sunday:** Buchstein *Nordkante* (3 pitches, 5, 35 min). Abort by 13:00.
-- **Your pick (landing tile):** Alpspitze *Dacherl Weg* — user-selected, star icon. Grade/pitches not locked from a public topo.
+- Code: `web/gate.js` (sessionStorage; change the `PASS` constant to rotate)
+- Client-side only — direct asset URLs are still fetchable. Prefer Vercel Deployment Protection later for real locking.
 
-Kaiser *Nordwandliebe* and Kampenwand stay in the pool but are no closer than from Munich.
+## Conz import status
 
-6+ lines (*Tirol Plaisir*, *Alpspitz-Plaisir*, *Möwe Jonathan*) stay as **over grade**.
+- **74** Conz-touched Dolomites cards (`web/dolomites-conz.js`); full Dolomites pool **~179**
+- Topos **68** / walls **35** / text pages on nearly all
+- Images: `web/assets/topos/dolomites/guidebook/conz-new-age/`
+- Inventory: `inbox/guidebook/CONZ-INVENTORY.md`
+- Gaps note: `memory/CONZ-GAPS.md`
+- OCR pass2 ledger: `inbox/guidebook/ocr-pass2-ledger.json`
+- Rebuild: `python inbox/guidebook/build_conz_import.py`
 
-Site: https://strawberry-express.vercel.app — **101 Home Alps** routes plus **109 Dolomites** cards (MSL + 23 sport crags). Region switch under the brand: Home Alps · Bad Tölz vs Dolomites. Dolomites-only chip: **Sport crags**. Favorites: Martin / Antonia via `/api/picks` + Vercel Blob.
-
-## Topos
-
-bergsteigen.com drawn topos are **BERGSTEIGEN PRO** blurs. Do not show them.
-
-Public replacements are wired (geiselstein, Stadler). Nodlsuppn uses the Wetterstein Bergführer public PDF drawing. If no honest public topo exists, the tile is empty.
-
-**Coverage (before Dacherl):** 56 / 100 had a tile. Nodlsuppn now has one. Nebelgespenst and Buchstein Nordkante still empty.
-
-Blocklist: `web/media-map.js` → `PAYWALL_BLUR` + `resolveMedia`.
-
-## User-selected routes
-
-Flag: `userSelected: true` on the route object. Renders a leaf-green star on the landing pair, list cards, and detail title. Always pinned to the top of the list. Current: `dacherl-weg` only.
+**Still missing topos in the shoot:** Hakuna Matata, Trilly / Lady Castelli / I Violinisti, Dibona–Nasce, Odio la Guerra.
 
 ## If they message next
 
-1. Confirm the Dolomites region switch live after deploy (`#/dolomites`). Drive column becomes Approach. Alps `#/` must still be Tölz. Sport crags chip only in Dolomites.
-2. Lock trip **dates** and a valley base (Cortina vs Corvara/Sella vs Misurina) before writing a trip brief.
-3. More public raster topos: ramellasergio Cinque Torri sketches linked; Kostner hut photos in; guidedolomiti webps 403.
-4. Gino Bellumat is **6a+ obl** (partial over grade). In-band Vallon: *Le Mani della Guida*, *Ercole*, *Palestra del Lago #3*.
-5. Confirm whether Antonio is a different partner from Antonia in the app.
+1. Deploy so gate + Conz assets hit production.
+2. Lock trip dates + valley base; shortlist in-band Conz lines.
+3. Quality pass from `CONZ-GAPS.md` (page numbers, re-shoot missing topos).
+4. Optional: Vercel Deployment Protection (stronger than `gate.js`).
 
 ## Do not
 
 - Rank from Munich.
-- Show a bergsteigen paywall blur as a topo.
-- Invent a Dacherl pitch list.
-- Put a Benediktenwand overview on Buchstein / Brauneck / compact cards.
-- Suggest Leonhardstein, Ruchenköpfe, Steinplatte, Geierwand Haiming, Guffert south, or Hörndlwand (1:54) for this heat.
-- Call Adamplatte or Benediktenwand classics "well protected sport."
-- Copy paid guidebook topos into the repo.
+- Confuse Averau / Cinque Torri / Torre del Lago *Via delle Guide*.
+- Copy VL / Panico / Scoiattoli plates.

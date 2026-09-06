@@ -32,8 +32,8 @@ See `DECISIONS.md`. Summary:
 | `destinations/INDEX.md` | Seeded 2026-08-14 (10 go + 4 heat-rejects) |
 | First trip brief | `trips/2026-08-15-heat-weekend.md` |
 | Route cards | `routes/INDEX.md` (10 files, 2026-08-14) |
-| Live site | 101-route Home Alps pool from Bad Tölz **plus** a separate Dolomites search area (`#/dolomites`, 109 cards: named MSL + 23 packed sport crags, drive filter off) |
-| Topos | Public wall overviews only. bergsteigen paywall blurs blocked in `web/media-map.js`. Nodlsuppn = Wetterstein public PDF |
+| Live site | 101-route Home Alps + Dolomites (`#/dolomites`, ~179 cards incl. **74** Conz-touched). Password gate: `web/gate.js` |
+| Topos | Public overviews + purchased Conz plates in `web/assets/topos/dolomites/guidebook/conz-new-age/` (68 topos). Gaps: `memory/CONZ-GAPS.md` |
 | User picks | `userSelected: true` — landing star tile + pinned list. Current: Dacherl Weg |
 
 ## Open threads

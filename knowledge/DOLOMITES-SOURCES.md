@@ -25,7 +25,8 @@ One search area on the site: **Dolomites** (UNESCO groups plus Lienzer Dolomiten
 
 ## Cite, do not copy
 
-- Florian Wenter / Vertical Life *Mehrseillängen Dolomiten* (138 well-protected MSL)
+- Florian Wenter / Vertical Life *Mehrseillängen Dolomiten* (138 well-protected MSL) — cite only; do not copy plates
+- Alessio Conz / Versante Sud *Dolomiti New Age* (2020, ~130 bolted MSL ≤7a) — **purchased**; photos in `web/assets/topos/dolomites/guidebook/conz-new-age/` via `web/dolomites-conz.js`
 - *Falesie a Cortina* (Scoiattoli)
 - Panico Dolomiten Bände
 - Ivo Rabanser *Best of Dolomiten*
