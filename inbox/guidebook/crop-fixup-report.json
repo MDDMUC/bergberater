@@ -1,0 +1,200 @@
+[
+  {
+    "file": "_sector-brenta-map.jpg",
+    "rot": 180,
+    "crop": [
+      45,
+      986,
+      1884,
+      3637
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "_sector-falzarego-map.jpg",
+    "rot": 0,
+    "crop": [
+      62,
+      872,
+      1884,
+      3402
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "compay-segundo-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      809,
+      1884,
+      3270
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "corto-maltese-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      809,
+      1884,
+      3270
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "el-mezdi-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      569,
+      1884,
+      3278
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "i-violinisti-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      868,
+      1855,
+      3266
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "la-crusc-topo.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      735,
+      1884,
+      3364
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "lady-castelli-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      868,
+      1855,
+      3266
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "lueckenbuesser-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      708,
+      1850,
+      3140
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "soloist-text.jpg",
+    "rot": 180,
+    "crop": [
+      0,
+      736,
+      1876,
+      4080
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "spigolo-zero-wall.jpg",
+    "rot": 0,
+    "crop": [
+      42,
+      556,
+      1784,
+      3352
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "tridentina-crusc-text.jpg",
+    "rot": 0,
+    "crop": [
+      38,
+      644,
+      1884,
+      3485
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "trilly-black-white-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      868,
+      1855,
+      3266
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "un-indovino-mi-disse-text.jpg",
+    "rot": 180,
+    "crop": [
+      0,
+      736,
+      1876,
+      4080
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "via-del-camino-fanis-text.jpg",
+    "rot": 0,
+    "crop": [
+      0,
+      711,
+      1884,
+      3498
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "via-stefano-vidi-text.jpg",
+    "rot": 180,
+    "crop": [
+      0,
+      736,
+      1876,
+      4080
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "via-tridentina-sella-text.jpg",
+    "rot": 180,
+    "crop": [
+      230,
+      883,
+      1884,
+      3292
+    ],
+    "still_bad": false
+  },
+  {
+    "file": "via-tridentina-sella-wall.jpg",
+    "rot": 180,
+    "crop": [
+      69,
+      754,
+      1795,
+      3479
+    ],
+    "still_bad": false
+  }
+]

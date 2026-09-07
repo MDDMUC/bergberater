@@ -6,6 +6,8 @@
   const mapBox = document.getElementById("map-box");
   const mast = document.getElementById("home-mast");
   const picksEl = document.getElementById("picks");
+  const bookEl = document.getElementById("book");
+  const weatherBox = document.getElementById("weather-box");
   const chips = () => document.querySelectorAll(".chip[data-filter]");
   const PICKS_KEY = "sx-picks-v2";
   const WHO_KEY = "sx-who";
@@ -18,10 +20,12 @@
     martin: { liked: [], rejected: [] },
     antonia: { liked: [], rejected: [] }
   };
-  let filter = "top";
+  let filter = localStorage.getItem(REGION_KEY) === "dolomites" ? "all" : "top";
   let lang = localStorage.getItem("sx-lang") === "de" ? "de" : "en";
   let region = localStorage.getItem(REGION_KEY) === "dolomites" ? "dolomites" : "alps";
   let map, markersLayer;
+  let bookPage = 0;
+  let bookKeyHandler = null;
 
   function isDolo() {
     return region === "dolomites";
@@ -63,16 +67,52 @@
       const rest = hash.slice("dolomites/".length);
       if (!rest || rest === "map") return { view: "list", region: "dolomites" };
       if (rest === "likes" || rest === "favorites") return { view: "likes", region: "dolomites" };
+      if (rest === "book" || rest.startsWith("book/")) {
+        const pagePart = rest === "book" ? "" : rest.slice("book/".length);
+        const idx = pagePart === "" ? 0 : Math.max(0, parseInt(pagePart, 10) || 0);
+        return { view: "book", region: "dolomites", page: idx };
+      }
       return { view: "detail", region: "dolomites", id: rest };
     }
     return { view: "detail", region: "alps", id: hash };
   }
 
   function setRegion(next, navigate) {
+    const prev = region;
     region = next === "dolomites" ? "dolomites" : "alps";
     localStorage.setItem(REGION_KEY, region);
     document.body.classList.toggle("region-dolomites", isDolo());
+    if (prev !== region) {
+      filter = isDolo() ? "all" : "top";
+    }
     if (navigate) location.hash = listHref();
+  }
+
+  function isConzRoute(r) {
+    if (!r) return false;
+    if (r.sourceBook === "conz-dolomiti-new-age") return true;
+    if (String(r.id || "").startsWith("conz-")) return true;
+    return !!(r.conzTextImg || (r.topoImg && String(r.topoImg).includes("/conz-new-age/")));
+  }
+
+  function conzPages() {
+    return (window.CONZ_GUIDEBOOK && window.CONZ_GUIDEBOOK.pages) || [];
+  }
+
+  function routeForGuidebookPage(page) {
+    if (!page || !page.src) return null;
+    const file = String(page.src).split("/").pop();
+    const base = file.replace(/\.(jpe?g|png|webp)$/i, "");
+    const slug = base.replace(/-(text|topo|wall|overview)$/i, "");
+    const routes = window.DOLOMITES_ROUTES || [];
+    const hit = routes.find((r) => {
+      const media = [r.topoImg, r.wallImg, r.conzTextImg].concat(r.photos || []).filter(Boolean);
+      return media.some((src) => {
+        const name = String(src).split("/").pop().replace(/\.(jpe?g|png|webp)$/i, "");
+        return name === base || name.replace(/-(text|topo|wall|overview)$/i, "") === slug;
+      });
+    });
+    return hit || null;
   }
 
   function t() {
@@ -331,14 +371,15 @@
   function parkingBlock(id) {
     const L = logistics(id);
     const ui = t();
-    if (!L) return "";
+    if (!L || !L.parking) return "";
     const p = L.parking;
     const s = L.start;
+    const links = navButtons(id);
     return `<section class="block parking-box">
       <h2>${ui.parkingTitle}</h2>
       <p><strong>${ui.parkingLot}:</strong> ${p.name}</p>
       ${s ? `<p><strong>${ui.routeStart}:</strong> ${s.name}</p>` : ""}
-      <div class="links">${navButtons(id)}</div>
+      ${links ? `<div class="links">${links}</div>` : ""}
     </section>`;
   }
 
@@ -478,14 +519,24 @@
     let rows = scoredPool();
     const recommendable = (x) => x.r.overGrade !== true && !(x.match && x.match.tooLong);
     const picked = rows.filter((x) => isUserSelected(x.r));
-    if (filter === "sat") rows = rows.filter((x) => x.r.day === "sat" && recommendable(x));
-    else if (filter === "sun") rows = rows.filter((x) => x.r.day === "sun" && recommendable(x));
-    else if (filter === "n") rows = rows.filter((x) => northish(x.r.aspect) && recommendable(x));
-    else if (filter === "sport") rows = rows.filter((x) => x.r.sportCrag && recommendable(x));
-    else if (filter === "all") rows = rows.slice();
-    else rows = rows.filter(recommendable);
-    const cap = window.SELECTION && window.SELECTION.topN ? window.SELECTION.topN : 12;
-    if (filter !== "all") rows = rows.slice(0, cap);
+    if (isDolo()) {
+      if (filter === "n") rows = rows.filter((x) => northish(x.r.aspect));
+      else if (filter === "sport") rows = rows.filter((x) => x.r.sportCrag);
+      else if (filter === "conz") rows = rows.filter((x) => isConzRoute(x.r));
+      else if (filter === "all") rows = rows.slice();
+      else rows = rows.filter(recommendable);
+      const cap = (window.SELECTION_DOLOMITES && window.SELECTION_DOLOMITES.topN) || 12;
+      if (filter === "top") rows = rows.slice(0, cap);
+    } else {
+      if (filter === "sat") rows = rows.filter((x) => x.r.day === "sat" && recommendable(x));
+      else if (filter === "sun") rows = rows.filter((x) => x.r.day === "sun" && recommendable(x));
+      else if (filter === "n") rows = rows.filter((x) => northish(x.r.aspect) && recommendable(x));
+      else if (filter === "sport") rows = rows.filter((x) => x.r.sportCrag && recommendable(x));
+      else if (filter === "all") rows = rows.slice();
+      else rows = rows.filter(recommendable);
+      const cap = window.SELECTION && window.SELECTION.topN ? window.SELECTION.topN : 12;
+      if (filter !== "all") rows = rows.slice(0, cap);
+    }
     const rest = rows.filter((x) => !isUserSelected(x.r));
     return picked.concat(rest);
   }
@@ -535,11 +586,17 @@
           ? `<span class="tag over">${ui.partial}</span>`
           : "";
     const longTag = match.tooLong ? `<span class="tag over">${ui.tooLong}</span>` : "";
+    const dayOrBook =
+      raw.region === "dolomites" || isDolo()
+        ? isConzRoute(raw)
+          ? `<span class="tag conz">${ui.conzTag}</span>`
+          : `<span class="tag n">${raw.massif || raw.wall}</span>`
+        : `<span class="tag ${raw.day}">${r.dayLabel}</span>`;
     return `
       <a class="card${isUserSelected(raw) ? " card-user-pick" : ""}" href="${routeHref(raw.id)}">
         <div class="card-top">
           <div class="meta">
-            <span class="tag ${raw.day}">${r.dayLabel}</span>
+            ${dayOrBook}
             <span class="tag n">${raw.aspect}</span>
             <span class="tag ${protClass(raw.protection)}">${protLabel(raw.protection)}</span>
             ${over}
@@ -549,7 +606,7 @@
             ${raw.sportCrag ? `<span class="tag ebike">${ui.sportTag}</span>` : ""}
             ${isUserSelected(raw) ? `<span class="tag user-pick">${userPickMark()}${ui.userPick}</span>` : ""}
           </div>
-          <span class="match-rank" title="${ui.match}">${match.total}<small>%</small></span>
+          ${isDolo() ? "" : `<span class="match-rank" title="${ui.match}">${match.total}<small>%</small></span>`}
         </div>
         <h3>${isUserSelected(raw) ? userPickMark() : ""}${raw.name}</h3>
         <p class="wall">${raw.wall} · ${raw.massif}</p>
@@ -558,7 +615,11 @@
           <div><dt>${raw.region === "dolomites" || isDolo() ? ui.approachFrom : ui.drive}</dt><dd>${raw.drive}</dd></div>
           <div><dt>${ui.grade}</dt><dd>${raw.grade}</dd></div>
           <div><dt>${ui.pitches}</dt><dd>${raw.pitches}</dd></div>
-          <div><dt>${ui.day}</dt><dd>${raw.day === "sat" ? ui.saturday : ui.sunday}</dd></div>
+          ${
+            raw.region === "dolomites" || isDolo()
+              ? ""
+              : `<div><dt>${ui.day}</dt><dd>${raw.day === "sat" ? ui.saturday : ui.sunday}</dd></div>`
+          }
         </dl>
       </a>`;
   }
@@ -604,7 +665,11 @@
     return `
       <div class="detail-head">
         <div>
-          <p class="eyebrow">${ui.match} ${match.total}% · ${r.dayLabel}${isUserSelected(raw) ? ` · ${ui.userPick}` : ""}</p>
+          <p class="eyebrow">${
+            raw.region === "dolomites"
+              ? `${isConzRoute(raw) ? ui.conzTag + " · " : ""}${raw.grade} · ${raw.aspect}${isUserSelected(raw) ? ` · ${ui.userPick}` : ""}`
+              : `${ui.match} ${match.total}% · ${r.dayLabel}${isUserSelected(raw) ? ` · ${ui.userPick}` : ""}`
+          }</p>
           <h1>${isUserSelected(raw) ? userPickMark() : ""}${raw.name}</h1>
           <p class="lede">${raw.wall} · ${raw.massif}</p>
           ${voteButtons(raw.id)}
@@ -615,10 +680,14 @@
           <a class="back" href="${listHref()}">${raw.region === "dolomites" ? ui.doloBack : ui.back}</a>
         </div>
       </div>
-      <div id="detail-map" class="map-frame map-frame-sm" role="region"></div>
+      ${
+        logistics(raw.id) || window.ROUTE_COORDS[raw.id] || raw.lat != null
+          ? `<div id="detail-map" class="map-frame map-frame-sm" role="region"></div>`
+          : ""
+      }
       ${parkingBlock(raw.id)}
       ${raw.region === "dolomites" ? "" : ebikeBlock(raw.id)}
-      ${jamHTML(raw.id)}
+      ${raw.region === "dolomites" ? "" : jamHTML(raw.id)}
       ${betaHTML(raw.id)}
       <section class="block media topo-block" data-zoom-set>
         <h2>${ui.topo}</h2>
@@ -644,7 +713,7 @@
         <h2>${ui.photos}</h2>
         ${galleryHTML(raw.id, raw.name)}
       </section>
-      ${matchBars(raw)}
+      ${raw.region === "dolomites" ? "" : matchBars(raw)}
       <dl class="factgrid">
         <div class="fact"><dt>${raw.region === "dolomites" ? ui.approachFrom : ui.driveFrom}</dt><dd>${raw.drive}</dd></div>
         <div class="fact"><dt>${ui.via}</dt><dd>${r.via || raw.via}</dd></div>
@@ -767,22 +836,28 @@
     document.getElementById("h1a").textContent = dolo ? ui.doloH1a : ui.h1a;
     document.getElementById("h1b").textContent = dolo ? ui.doloH1b : ui.h1b;
     document.getElementById("lede").innerHTML = dolo ? ui.doloLede : ui.lede;
-    document.getElementById("weather-kicker").textContent = dolo ? ui.doloWeatherKicker : ui.weatherKicker;
-    document.getElementById("weather-p1").textContent = dolo ? ui.doloWeatherP1 : ui.weatherP1;
-    document.getElementById("weather-p2").textContent = dolo ? ui.doloWeatherP2 : ui.weatherP2;
+    if (weatherBox) weatherBox.hidden = !!dolo;
+    if (!dolo) {
+      document.getElementById("weather-kicker").textContent = ui.weatherKicker;
+      document.getElementById("weather-p1").textContent = ui.weatherP1;
+      document.getElementById("weather-p2").textContent = ui.weatherP2;
+    }
     paintPair();
     document.getElementById("map-title").textContent = dolo ? ui.doloMapTitle : ui.mapTitle;
     document.getElementById("map-hint").textContent = dolo ? ui.doloMapHint : ui.mapHint;
     document.getElementById("footer").textContent = dolo ? ui.doloFooter : ui.footer;
     document.getElementById("filters").setAttribute("aria-label", ui.filterAria);
-    if (!dolo && filter === "sport") filter = "top";
+    if (dolo && (filter === "sat" || filter === "sun" || filter === "top")) filter = "all";
+    if (!dolo && (filter === "sport" || filter === "conz")) filter = "top";
     const allN = catalog().length;
     chips().forEach((btn) => {
-      let label = ui.filters[btn.dataset.filter];
-      if (btn.dataset.filter === "all") label = `${ui.filters.all} ${allN}`;
+      const key = btn.dataset.filter;
+      let label = ui.filters[key];
+      if (key === "all") label = `${ui.filters.all} ${allN}`;
       btn.textContent = label;
-      btn.setAttribute("aria-pressed", String(btn.dataset.filter === filter));
-      if (btn.dataset.filter === "sport") btn.hidden = !dolo;
+      btn.setAttribute("aria-pressed", String(key === filter));
+      if (btn.hasAttribute("data-alps-only")) btn.hidden = !!dolo;
+      if (btn.hasAttribute("data-dolo-only")) btn.hidden = !dolo;
     });
     document.querySelectorAll("[data-lang]").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
@@ -823,24 +898,26 @@
     const ui = t();
     const picks = userSelectedRoutes();
     pair.classList.toggle("has-pick", picks.length > 0);
-    let satSun;
+    pair.classList.toggle("dolo-book-pair", isDolo());
+    let lead;
     if (isDolo()) {
-      const d = defaultPair();
-      const sat = d.sat;
-      const sun = d.sun;
-      satSun = `
-      <a href="${sat ? routeHref(sat.id) : listHref()}">
-        <div class="kicker" id="sat-kicker">${ui.saturday}${sat ? " · " + ui.topMatch : ""}</div>
-        <h2>${sat ? sat.name : "—"}</h2>
-        <p id="sat-blurb">${sat ? `${sat.wall} · ${sat.drive} · ${sat.grade}` : ""}</p>
-      </a>
-      <a href="${sun ? routeHref(sun.id) : listHref()}">
-        <div class="kicker" id="sun-kicker">${ui.sunday}${sun ? " · " + ui.topMatch : ""}</div>
-        <h2>${sun ? sun.name : "—"}</h2>
-        <p id="sun-blurb">${sun ? `${sun.wall} · ${sun.drive} · ${sun.grade}` : ""}</p>
+      const pages = conzPages();
+      const n = pages.length;
+      const cover = pages[0] && pages[0].src ? localSrc(pages[0].src) : "";
+      lead = `
+      <a class="book-tile" href="#/dolomites/book">
+        <div class="kicker" id="sat-kicker">${ui.bookKicker}</div>
+        <div class="book-tile-body">
+          ${cover ? `<img class="book-tile-cover" src="${cover}" alt="">` : ""}
+          <div>
+            <h2>${ui.bookTitle}</h2>
+            <p id="sat-blurb">${ui.bookBlurb}${n ? ` · ${n} pages` : ""}</p>
+            <span class="book-tile-cta">${ui.bookOpen}</span>
+          </div>
+        </div>
       </a>`;
     } else {
-      satSun = `
+      lead = `
       <a href="#/rotspitz">
         <div class="kicker" id="sat-kicker">${ui.satKicker}</div>
         <h2>Hosentöter</h2>
@@ -861,10 +938,18 @@
       </a>`
       )
       .join("");
-    pair.innerHTML = satSun + pickTiles;
+    pair.innerHTML = lead + pickTiles;
+  }
+
+  function unbindBookKeys() {
+    if (bookKeyHandler) {
+      window.removeEventListener("keydown", bookKeyHandler);
+      bookKeyHandler = null;
+    }
   }
 
   function showList() {
+    unbindBookKeys();
     list.classList.remove("hidden");
     pair.classList.remove("hidden");
     mapBox.classList.remove("hidden");
@@ -872,7 +957,8 @@
     detail.classList.remove("open");
     detail.hidden = true;
     picksEl.hidden = true;
-    document.title = t().title;
+    if (bookEl) bookEl.hidden = true;
+    document.title = isDolo() ? t().doloTitle : t().title;
     if (window.SXZoom) window.SXZoom.close();
     applyChrome();
     renderGrid();
@@ -907,6 +993,7 @@
       showList();
       return;
     }
+    unbindBookKeys();
     if (r.region === "dolomites") region = "dolomites";
     else region = "alps";
     localStorage.setItem(REGION_KEY, region);
@@ -915,6 +1002,7 @@
     mapBox.classList.add("hidden");
     mast.classList.add("hidden");
     picksEl.hidden = true;
+    if (bookEl) bookEl.hidden = true;
     detail.hidden = false;
     detail.classList.add("open");
     applyChrome();
@@ -924,6 +1012,122 @@
     });
     window.scrollTo(0, 0);
     document.title = `${r.name} · Strawberry Express`;
+  }
+
+  function bookHref(pageIdx) {
+    return `#/dolomites/book/${pageIdx}`;
+  }
+
+  function bookHTML(pageIdx) {
+    const ui = t();
+    const pages = conzPages();
+    const total = pages.length;
+    if (!total) {
+      return `<div class="book-head"><a class="back" href="#/dolomites">${ui.bookBack}</a><p>${ui.bookNoRoute}</p></div>`;
+    }
+    const idx = Math.max(0, Math.min(total - 1, pageIdx | 0));
+    bookPage = idx;
+    const page = pages[idx];
+    const src = localSrc(page.src);
+    const roleKey = page.role && ui.bookRole[page.role] ? page.role : "other";
+    const roleLabel = ui.bookRole[roleKey] || page.role || "";
+    const linked = routeForGuidebookPage(page);
+    const prevDisabled = idx <= 0 ? "disabled" : "";
+    const nextDisabled = idx >= total - 1 ? "disabled" : "";
+    const pageLabel = ui.bookPageOf.replace("{n}", String(idx + 1)).replace("{total}", String(total));
+    const guide = window.CONZ_GUIDEBOOK || {};
+    return `
+      <div class="book-head">
+        <div>
+          <p class="eyebrow">${ui.bookKicker} · ${guide.author || "Conz"}</p>
+          <h1>${guide.title || ui.bookTitle}</h1>
+          <p class="lede">${page.label || ""}</p>
+        </div>
+        <div class="book-actions">
+          <a class="back" href="#/dolomites">${ui.bookBack}</a>
+        </div>
+      </div>
+      <div class="book-stage" data-zoom-set>
+        <button type="button" class="book-nav book-prev" data-book-nav="prev" ${prevDisabled} aria-label="${ui.bookPrev}">‹</button>
+        <figure class="book-page">
+          ${
+            src
+              ? `<button type="button" class="zoom-thumb book-zoom" data-zoom-src="${src}" data-zoom-kind="topo">
+            <img src="${src}" alt="${page.label || ui.bookTitle}" loading="eager">
+            <span class="zoom-hint">${ui.zoomHint}</span>
+          </button>`
+              : `<p>${ui.noTopo}</p>`
+          }
+          <figcaption>
+            <span class="book-role">${roleLabel}</span>
+            <span class="book-count">${pageLabel}${page.page != null ? ` · p.${page.page}` : ""}</span>
+          </figcaption>
+        </figure>
+        <button type="button" class="book-nav book-next" data-book-nav="next" ${nextDisabled} aria-label="${ui.bookNext}">›</button>
+      </div>
+      <div class="book-footer">
+        ${
+          linked
+            ? `<a class="nav-btn nav-btn-start" href="${routeHref(linked.id)}">${ui.bookOpenRoute} · ${linked.name}</a>`
+            : `<p class="book-no-route">${ui.bookNoRoute}</p>`
+        }
+        <div class="book-pager">
+          <button type="button" class="chip" data-book-nav="prev" ${prevDisabled}>${ui.bookPrev}</button>
+          <button type="button" class="chip" data-book-nav="next" ${nextDisabled}>${ui.bookNext}</button>
+        </div>
+      </div>`;
+  }
+
+  function goBookPage(delta) {
+    const pages = conzPages();
+    if (!pages.length) return;
+    const next = Math.max(0, Math.min(pages.length - 1, bookPage + delta));
+    if (next === bookPage && delta !== 0) return;
+    location.hash = bookHref(next);
+  }
+
+  function showBook(pageIdx) {
+    region = "dolomites";
+    localStorage.setItem(REGION_KEY, region);
+    list.classList.add("hidden");
+    pair.classList.add("hidden");
+    mapBox.classList.add("hidden");
+    mast.classList.add("hidden");
+    detail.hidden = true;
+    detail.classList.remove("open");
+    picksEl.hidden = true;
+    if (!bookEl) {
+      showList();
+      return;
+    }
+    bookEl.hidden = false;
+    applyChrome();
+    bookEl.innerHTML = bookHTML(pageIdx);
+    if (window.SXZoom) {
+      window.SXZoom.close();
+      window.SXZoom.bind(bookEl);
+    }
+    bookEl.querySelectorAll("[data-book-nav]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.disabled) return;
+        goBookPage(btn.dataset.bookNav === "prev" ? -1 : 1);
+      });
+    });
+    unbindBookKeys();
+    bookKeyHandler = (e) => {
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        goBookPage(-1);
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        goBookPage(1);
+      } else if (e.key === "Escape") {
+        location.hash = "#/dolomites";
+      }
+    };
+    window.addEventListener("keydown", bookKeyHandler);
+    document.title = `${t().bookTitle} · Strawberry Express`;
+    window.scrollTo(0, 0);
   }
 
   function picksHTML() {
@@ -968,12 +1172,14 @@
   }
 
   function showPicks() {
+    unbindBookKeys();
     list.classList.add("hidden");
     pair.classList.add("hidden");
     mapBox.classList.add("hidden");
     mast.classList.add("hidden");
     detail.hidden = true;
     detail.classList.remove("open");
+    if (bookEl) bookEl.hidden = true;
     picksEl.hidden = false;
     if (window.SXZoom) window.SXZoom.close();
     applyChrome();
@@ -997,10 +1203,13 @@
   function route() {
     const parsed = parseHash();
     if (parsed.region) {
+      const prev = region;
       region = parsed.region;
       localStorage.setItem(REGION_KEY, region);
+      if (prev !== region) filter = isDolo() ? "all" : "top";
     }
     if (parsed.view === "likes") showPicks();
+    else if (parsed.view === "book") showBook(parsed.page || 0);
     else if (parsed.view === "detail") showDetail(parsed.id);
     else showList();
   }

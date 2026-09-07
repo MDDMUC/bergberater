@@ -441,7 +441,10 @@ window.ROUTE_HUB = {
 };
 
 window.routeLogistics = function routeLogistics(id) {
-  const key = window.ROUTE_HUB[id] || "local";
+  // No invented fallback: unmapped routes (e.g. new Conz cards) must not
+  // inherit the Tölzer-Land "local" hub. Map them in ROUTE_HUB or hide nav.
+  const key = window.ROUTE_HUB[id];
+  if (!key) return null;
   const hub = window.APPROACH_HUBS[key];
   if (!hub) return null;
   const start = Object.assign({}, hub.start);

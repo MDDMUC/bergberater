@@ -66,6 +66,7 @@
   }
 
   if (unlocked()) {
+    document.documentElement.classList.remove("gate-locked");
     document.documentElement.classList.add("gate-open");
     return;
   }

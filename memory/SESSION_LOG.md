@@ -175,3 +175,20 @@ Catalog is now 101 named cards.
 
 - Committed password gate, Conz catalog/assets, gaps note, memory/knowledge updates.
 - Left raw zip / HEIC / working JPGs out of git (`.gitignore`).
+
+## 2026-09-06 — Conz image crop/rotate
+
+- Processed all 183 guidebook assets under `web/assets/topos/dolomites/guidebook/conz-new-age/`.
+- 119 rotated 180° via OCR; content-aware crop removed white-chair margins.
+- Pre-crop backup: `inbox/guidebook/conz-assets-pre-crop/`. Text-page re-audit: 73/74 ok, fixed Via dell'Arma.
+
+## 2026-09-07 — Dolomites catalog UX + Conz book quality
+
+- Fixed Madonna/Ieri crossed topo+wall; Conz navigate no longer falls back to Bad Tölz local hub (65/70 mapped; unmapped hide nav).
+- Split UX: Home Alps keeps weather/Sat-Sun filters; Dolomites is trip catalog + Conz book flip-through (#/dolomites/book).
+- Deduped book pages (shared wall/text/topo plates); rebuilt web/conz-guidebook-pages.js.
+- User manually corrected guidebook JPGs (rotate/crop/EXIF). Agent EXIF strip briefly interfered — restored EXIF orientation=3 on the 30 tagged files; do not blanket-rotate those assets again.
+- Media path audit: Conz route + book images all under web/assets/topos/dolomites/guidebook/conz-new-age/.
+
+**Open:** Antonio/Martin Dolomites trip dates; remaining Conz topo gaps; spot-check book pages after hard-refresh; do not auto-rotate user EXIF work.
+

@@ -79,8 +79,8 @@ Catalog: `web/dolomites-conz.js`
 | El Mezdi | Sass dla Crusc / Heiligkreuzkofel | 6a | 250/8 | `20260906_154922.jpg` / `20260906_154932.jpg` / `20260906_154940.jpg` | in / ok |
 | La Crusc | Sass dla Crusc / Heiligkreuzkofel | 6a | 280/9 | `20260906_154951.jpg` / `20260906_155017.jpg` / `20260906_155010.jpg` | in / ok |
 | Tridentina | Sass dla Crusc / Heiligkreuzkofel | 6a+ | 250/8 | `20260906_155024.jpg` / `20260906_155035.jpg` / `20260906_155046.jpg` | in / ok |
-| Via della Madonna | Sass dla Crusc / Heiligkreuzkofel | 6a | 250/8 | `20260906_155058.jpg` / `20260906_155108.jpg` / `20260906_155125.jpg` | in / ok |
-| Ieri, Oggi, Domani | Sass dla Crusc / Heiligkreuzkofel | 6a | 280/10 | `20260906_155136.jpg` / `20260906_155152.jpg` / `20260906_155202.jpg` | in / ok |
+| Via della Madonna | Sass dla Crusc / Heiligkreuzkofel | 6a | 250/8 | `20260906_155058.jpg` / `20260906_155108.jpg` / `20260906_155202.jpg` | in / ok |
+| Ieri, Oggi, Domani | Sass dla Crusc / Heiligkreuzkofel | 6a | 280/10 | `20260906_155136.jpg` / `20260906_155152.jpg` / `20260906_155125.jpg` | in / ok |
 | Lückenbüßer | Sass dla Crusc / Heiligkreuzkofel | 6a+ | 250/9 | `20260906_155217.jpg` / `20260906_155224.jpg` / `20260906_155235.jpg` | in / ok |
 | Banane | Sass dla Crusc / Heiligkreuzkofel | 6b | 280/10 | `20260906_155247.jpg` / `20260906_155253.jpg` / `20260906_155235.jpg` | over / ok |
 

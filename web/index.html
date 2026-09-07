@@ -68,7 +68,7 @@
         <h1><span id="h1a">Which wall</span><br><em id="h1b">this weekend?</em></h1>
         <p class="lede" id="lede">One hundred options from <strong>Bad Tölz</strong>. We only pin the <strong>top matches</strong>: north shade, max UIAA 6, <strong>at most 10 pitches</strong>, well-protected multi-pitch, about two hours. Saturday is the long day. Sunday is short.</p>
       </div>
-      <aside class="weather">
+      <aside class="weather" id="weather-box">
         <strong id="weather-kicker">Weather · 14 Aug lookup</strong>
         <p id="weather-p1">Sat 33–35 °C, still stable. Sun: storms from the afternoon.</p>
         <p id="weather-p2">Big climb Saturday. Sunday east, off the rock by 13:00.</p>
@@ -98,11 +98,12 @@
 
     <div id="list">
       <div class="toolbar" id="filters" role="toolbar" aria-label="Filter routes">
-        <button class="chip" type="button" data-filter="top" aria-pressed="true">Top matches</button>
-        <button class="chip" type="button" data-filter="sat" aria-pressed="false">Saturday</button>
-        <button class="chip" type="button" data-filter="sun" aria-pressed="false">Sunday</button>
+        <button class="chip" type="button" data-filter="top" aria-pressed="true" data-alps-only>Top matches</button>
+        <button class="chip" type="button" data-filter="sat" aria-pressed="false" data-alps-only>Saturday</button>
+        <button class="chip" type="button" data-filter="sun" aria-pressed="false" data-alps-only>Sunday</button>
         <button class="chip" type="button" data-filter="n" aria-pressed="false">Due north</button>
-        <button class="chip" type="button" data-filter="sport" aria-pressed="false" hidden>Sport crags</button>
+        <button class="chip" type="button" data-filter="conz" aria-pressed="false" data-dolo-only hidden>Conz book</button>
+        <button class="chip" type="button" data-filter="sport" aria-pressed="false" data-dolo-only hidden>Sport crags</button>
         <button class="chip" type="button" data-filter="all" aria-pressed="false">All 100</button>
       </div>
       <p class="list-kicker" id="list-kicker"></p>
@@ -110,6 +111,7 @@
     </div>
 
     <article class="detail" id="detail" hidden></article>
+    <section class="book" id="book" hidden></section>
     <section class="picks" id="picks" hidden></section>
 
     <footer id="footer">
@@ -125,6 +127,7 @@
   <script src="dolomites-more.js"></script>
   <script src="dolomites-sport.js"></script>
   <script src="dolomites-conz.js"></script>
+  <script src="conz-guidebook-pages.js"></script>
   <script src="logistics.js"></script>
   <script src="dolomites-logistics.js"></script>
   <script src="score.js"></script>

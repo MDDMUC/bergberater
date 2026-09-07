@@ -1,0 +1,4943 @@
+[
+  {
+    "file": "_sector-brenta-index.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      88,
+      769,
+      1884,
+      3307
+    ],
+    "out": [
+      1796,
+      2538
+    ],
+    "orient": {
+      "s0": 2.821,
+      "s180": 2.992,
+      "n0": 19,
+      "n180": 30,
+      "t0": "BRENTAGRUPPE 08.Crozdel Rifugio 01.Corna Rossa 09. Campanile Teresa 02.Torrionedi Vallesinella 10.Brenta Alta 03. Castel",
+      "t180": "12 Camp CampailBssi 07. Punte di Campiglio Cima Omet 14. Spallone lrene 06. Cima Uomo 13. Castelletto inferiore di Mezzo",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "_sector-brenta-map.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      444,
+      1838,
+      3095
+    ],
+    "out": [
+      1838,
+      2651
+    ],
+    "orient": {
+      "s0": 4.361,
+      "s180": 3.167,
+      "n0": 162,
+      "n180": 105,
+      "t0": "Folgarida 55239 Cima Cesta 2453A Cima Valtina 2397 Cima Nana 2572A Cima Omet Cima Uomo 2467 2542 14 2645 13 Sasso Rosso ",
+      "t180": "13 C.Padaibta Molveno 2903 2959A Rifugio MDainn 60 Cima d'Ambiez A2657 xiApostoti A2615 Ri 2809T052 3136 Croz della 2880",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "_sector-corna-rossa-intro.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      802,
+      1884,
+      3193
+    ],
+    "out": [
+      1884,
+      2391
+    ],
+    "orient": {
+      "s0": 5.184,
+      "s180": 5.068,
+      "n0": 18,
+      "n180": 12,
+      "t0": "Brentagruppe CORNAROSSA[2350m] SUDI ebenen des Groste mit Skipisten und der Graffer Hutte, die das ganze Jahr Uber geoff",
+      "t180": "16 4. Via dell. 3.Zordano 2.Quinto e 1.Unaltr ZUSTIEG 2:CAMPO CARLO MAGNO aufsteigen, Graffer Hutteund zuden Routenabste",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "_sector-corna-rossa-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "_sector-falzarego-map.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      679,
+      1821,
+      3209
+    ],
+    "out": [
+      1821,
+      2530
+    ],
+    "orient": {
+      "s0": 3.138,
+      "s180": 3.151,
+      "n0": 71,
+      "n180": 112,
+      "t0": "9cZz ne19 Pieve Roncat Zeipu Fedare Rit A2595 25742 7452 18798 A2518 07 Scpiattoli Siel 45 Rif. 6027 2361 Cinque Torri e",
+      "t180": "FALZAREGO-TOFANE-CINQUE TORRI Stria,Castello del Settsass und Colde Limedes. ZUGANG AlleRouten erreicht man bequem ab de",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "_sector-sella-wall-overview.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      15,
+      779,
+      1884,
+      3344
+    ],
+    "out": [
+      1869,
+      2565
+    ],
+    "orient": {
+      "s0": 0.918,
+      "s180": 0.919,
+      "n0": 1,
+      "n180": 1,
+      "t0": "101",
+      "t180": "101",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "architetto-10-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      43,
+      1884,
+      3177
+    ],
+    "out": [
+      1884,
+      3134
+    ],
+    "orient": {
+      "s0": 10.422,
+      "s180": 9.214,
+      "n0": 62,
+      "n180": 55,
+      "t0": "Abstieg: Ab dem Gipfel auf der Wegspur bis auf 7.ARCHITETTO-10(O) die Nordseite des Felsturms lein paar Kletter- Sandro ",
+      "t180": "28 Material:8Expressschlingen Schwierigkeit:6c(6a+obl.]/S2/) Lange:80m(4SL) 6a PiergiorgioVidiFederica Mase(1997] 6.GONG",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "architetto-10-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      755,
+      1629,
+      3173
+    ],
+    "out": [
+      1629,
+      2418
+    ],
+    "orient": {
+      "s0": 0.786,
+      "s180": 0.786,
+      "n0": 1,
+      "n180": 1,
+      "t0": "29",
+      "t180": "29",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "architetto-10-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "aurora-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      39,
+      0,
+      1884,
+      3127
+    ],
+    "out": [
+      1845,
+      3127
+    ],
+    "orient": {
+      "s0": 10.113,
+      "s180": 11.423,
+      "n0": 23,
+      "n180": 29,
+      "t0": "32 Abstieg: Uber die Route abseilen. ckett Hutte queren. oberhalbdes Pfads fuhrt. zum FuB des Gerollfelds,das zum Einsti",
+      "t180": "Brentagruppe TORRIONEDIVALLESINELLA[2461m] 11.AURORA(SW) Andrea und Daniele Zanetti [1991] Lange:210m(6SL) Schwierigkeit",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "aurora-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      69,
+      799,
+      1814,
+      3293
+    ],
+    "out": [
+      1745,
+      2494
+    ],
+    "orient": {
+      "s0": 0.782,
+      "s180": 0.714,
+      "n0": 1,
+      "n180": 1,
+      "t0": "33",
+      "t180": "33",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "banane-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      65,
+      676,
+      1884,
+      3382
+    ],
+    "out": [
+      1819,
+      2706
+    ],
+    "orient": {
+      "s0": 0.917,
+      "s180": 0.898,
+      "n0": 1,
+      "n180": 1,
+      "t0": "261",
+      "t180": "261",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "banane-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      97,
+      1040,
+      1884,
+      3487
+    ],
+    "out": [
+      1787,
+      2447
+    ],
+    "orient": {
+      "s0": 10.255,
+      "s180": 10.353,
+      "n0": 30,
+      "n180": 36,
+      "t0": "262 Abstieg:Uber die Route abseilen. biszum Einstieg.0.45Std. +Q9 beim Col Colander weiter auf dem Miniussi-Weg in Richt",
+      "t180": "Agner CIMA FRASSENE 4.FERNANDASALTAIN BRANDA(S) G.Dal PozzoundM.Fontana (2001) Lange:170m(6SL) Schwierigkeit:7b+(7aobl.)",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "banane-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      58,
+      984,
+      1884,
+      3469
+    ],
+    "out": [
+      1826,
+      2485
+    ],
+    "orient": {
+      "s0": 10.119,
+      "s180": 10.142,
+      "n0": 23,
+      "n180": 24,
+      "t0": "258 +09 Abstieg:Abseilen Piombidei Laster und durch die Talmulde bis zum Fug der Wand kaum sichtbaren Pfad links um eine",
+      "t180": "2.SE SVITINON BUCA (SO) G.Dal Pozzo und M.Fontana Lange:200m(4SL) Schwierigkeit:7a(6cobl./SR2/ Material:10 Expressschlin",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "bella-e-monella-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      626,
+      1884,
+      3406
+    ],
+    "out": [
+      1884,
+      2780
+    ],
+    "orient": {
+      "s0": 10.39,
+      "s180": 10.473,
+      "n0": 36,
+      "n180": 44,
+      "t0": "188 gen und nach einer kleinen Scharte [West) auf Pfad breiten Kamin (3. Grad, betonierte Haken) abstei- Abstieg:Am Gipf",
+      "t180": "Falzarego-Tofane-Cinque Torri FALZAREGOTURME[2550m] TORREGRANDE TORRE PICCOLA 13.THEWALL(S) 12.BELLAEMONELLA(S) M.Dibona",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "bella-e-monella-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      11,
+      648,
+      1872,
+      3299
+    ],
+    "out": [
+      1861,
+      2651
+    ],
+    "orient": {
+      "s0": 2.186,
+      "s180": 0.919,
+      "n0": 2,
+      "n180": 1,
+      "t0": "190 Falzarego-",
+      "t180": "190",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "berge-in-flamme-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      957,
+      1884,
+      3571
+    ],
+    "out": [
+      1884,
+      2614
+    ],
+    "orient": {
+      "s0": 11.645,
+      "s180": 11.646,
+      "n0": 42,
+      "n180": 47,
+      "t0": "172 Schlitzes des Goldinger Tunnels. zulassen,Der Stand der SL5 liegt auf Hohe eines ren BH, die keine Zweifel an der Li",
+      "t180": "Falzarego-Tofane-Cinque Torri SASS DESTRIA-HEXENSTEIN[2477m] Richtung Valparotapass ZUSTIEG Ab dem Valparolapass dem Weg",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "berge-in-flamme-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      578,
+      1884,
+      3523
+    ],
+    "out": [
+      1884,
+      2945
+    ],
+    "orient": {
+      "s0": 1.251,
+      "s180": 1.418,
+      "n0": 10,
+      "n180": 18,
+      "t0": "171 30m 15c 30m 户25m 6a 40m WOE中 Veinfach 5a",
+      "t180": "5a 50ml /einfach 6a 40m 30m 14c 40m 6a 25m 30m 6a+ 15c 15c 56 新30m 5c/6a 171",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "berge-in-flamme-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      697,
+      1871,
+      3618
+    ],
+    "out": [
+      1871,
+      2921
+    ],
+    "orient": {
+      "s0": 1.154,
+      "s180": 1.295,
+      "n0": 7,
+      "n180": 7,
+      "t0": "175 6a+ q/+e9 Fenster Goldinger 5c Variante Richtung Valparolapass",
+      "t180": "Richtung Valparolapass Variante 15b Fenster Goldinger 6a+/6 Tunnel 175",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "brigida-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      656,
+      1764,
+      3400
+    ],
+    "out": [
+      1764,
+      2744
+    ],
+    "orient": {
+      "s0": 10.114,
+      "s180": 10.189,
+      "n0": 24,
+      "n180": 27,
+      "t0": "196 15b che nach den Abseilstanden. Westen ausgerichtete Wand, Vorsicht bei der Su- Steinmannchen und Haken am Wandfu.0,",
+      "t180": "TRIANGOLO DEL COL DEI BOS -Tofane-Cinque Torri Abstieg4Absellangena 30m uber die 15. BRIGIDA (S) nachWestenausgerichtete",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "brigida-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      86,
+      921,
+      1869,
+      3546
+    ],
+    "out": [
+      1783,
+      2625
+    ],
+    "orient": {
+      "s0": 0.679,
+      "s180": 0.791,
+      "n0": 1,
+      "n180": 2,
+      "t0": "6a+",
+      "t180": "6a+ 6a",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "calende-greche-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      1112,
+      1669,
+      3483
+    ],
+    "out": [
+      1669,
+      2371
+    ],
+    "orient": {
+      "s0": 11.275,
+      "s180": 11.345,
+      "n0": 23,
+      "n180": 26,
+      "t0": "89 7a Abstieg:Abseilen uber die Route. grasigen Stellen, BH mit gelber Reepschnur gut sichtbar. 938m na ohne bestimmten ",
+      "t180": "Brentagruppe CIMA0MET[2400m] 31.CALENDEGRECHE(W) N.SighelBaldssariDallapiccolaBass （2013) Lange:260m(9SL) Schwierigkeit:",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "calende-greche-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      895,
+      1884,
+      3299
+    ],
+    "out": [
+      1884,
+      2404
+    ],
+    "orient": {
+      "s0": 0.622,
+      "s180": 0.786,
+      "n0": 1,
+      "n180": 1,
+      "t0": "69",
+      "t180": "69",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "ciliegia-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      1100,
+      1884,
+      3401
+    ],
+    "out": [
+      1884,
+      2301
+    ],
+    "orient": {
+      "s0": 10.054,
+      "s180": 10.137,
+      "n0": 19,
+      "n180": 23,
+      "t0": "Abstieg:Abseilen,60mSeit. zum Einstieg aufsteigen. rione di Vallesinella angekommen,inder Muldebis Hutte queren. Am Fuf ",
+      "t180": "Brentagruppe CASTELLO DIVALLESINELLA[2780m] 12.CILIEGIA(N) PiergiorgioVidi&C.(2009) Lange:120m(5SL) Schwierigkeit:5a/S2/",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "ciliegia-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      230,
+      802,
+      1883,
+      3212
+    ],
+    "out": [
+      1653,
+      2410
+    ],
+    "orient": {
+      "s0": 0.732,
+      "s180": 0.679,
+      "n0": 1,
+      "n180": 1,
+      "t0": "35",
+      "t180": "35",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "compay-segundo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      811,
+      1884,
+      3272
+    ],
+    "out": [
+      1884,
+      2461
+    ],
+    "orient": {
+      "s0": 10.239,
+      "s180": 11.597,
+      "n0": 29,
+      "n180": 36,
+      "t0": "178 auf dem Weg bis zum Wandfus und uber den So- Richtung Caprile bis zum Pian di Falzarego,dann gefragt. nach, aber es ",
+      "t180": "7.COMPAYSEGUNDO(W) R.Galvagni,M.Maceri,(2003] -Cinque Torri Lange:200m[7SL) Schwierigkeit:6b [6a obl./S2/] Material:10 E",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "compay-segundo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      656,
+      1884,
+      3753
+    ],
+    "out": [
+      1884,
+      3097
+    ],
+    "orient": {
+      "s0": 1.277,
+      "s180": 1.486,
+      "n0": 13,
+      "n180": 20,
+      "t0": "181 5C 5b 15mk 35m 6av 20m电 4a 25m 30m起 99 W09 35m克",
+      "t180": "35m 30m 35m 15a 30m 60m 6b 15a 30ml 25m ta' 20m电 6a' 35m 30m 15mk 50m 35mk 5b/c 181",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "corto-maltese-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      811,
+      1884,
+      3272
+    ],
+    "out": [
+      1884,
+      2461
+    ],
+    "orient": {
+      "s0": 10.239,
+      "s180": 11.597,
+      "n0": 29,
+      "n180": 36,
+      "t0": "178 auf dem Weg bis zum Wandfus und uber den So- Richtung Caprile bis zum Pian di Falzarego,dann gefragt. nach, aber es ",
+      "t180": "7.COMPAYSEGUNDO(W) R.Galvagni,M.Maceri,(2003] -Cinque Torri Lange:200m[7SL) Schwierigkeit:6b [6a obl./S2/] Material:10 E",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "corto-maltese-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      656,
+      1884,
+      3753
+    ],
+    "out": [
+      1884,
+      3097
+    ],
+    "orient": {
+      "s0": 1.277,
+      "s180": 1.486,
+      "n0": 13,
+      "n180": 20,
+      "t0": "181 5C 5b 15mk 35m 6av 20m电 4a 25m 30m起 99 W09 35m克",
+      "t180": "35m 30m 35m 15a 30m 60m 6b 15a 30ml 25m ta' 20m电 6a' 35m 30m 15mk 50m 35mk 5b/c 181",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "della-fonte-della-giovinezza-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      37,
+      244,
+      1846,
+      3835
+    ],
+    "out": [
+      1809,
+      3591
+    ],
+    "orient": {
+      "s0": 10.156,
+      "s180": 10.158,
+      "n0": 24,
+      "n180": 24,
+      "t0": "Rosengartengruppe PALA DELLAGHIACCIA[2423m] 5.DELLAFONTEDELLA GIOVINEZZA(W) F.Giongo,A.Bonet(2013) Lange:270m(8SL) Schwi",
+      "t180": "08 Scalette. malweg und dann auf dem Pfad des Passo delle Abstieg: Abseilen oder kletternd uber den Nor- ersten SLderBat",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "della-fonte-della-giovinezza-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      191,
+      1012,
+      1866,
+      3277
+    ],
+    "out": [
+      1675,
+      2265
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.0,
+      "n0": 0,
+      "n180": 0,
+      "t0": "",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "dibona-nasce-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      978,
+      1884,
+      3559
+    ],
+    "out": [
+      1884,
+      2581
+    ],
+    "orient": {
+      "s0": 11.458,
+      "s180": 11.608,
+      "n0": 30,
+      "n180": 38,
+      "t0": "5b Seillangen. mitAbseilringl.Eine40mSeillangeoder zwei20m Abstieg:Am Gipfel nach Norden abseilen (Kette Gipfel.25m,5a. ",
+      "t180": "7.DIBONA-NASCE(N) M.Dibona,A.Nasce -Cinque Torri Lange:130m(5SL) Schwierigkeit:5b/S2/ Material:10 Expressschlingen,Reeps",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "el-mezdi-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      803,
+      1884,
+      3513
+    ],
+    "out": [
+      1884,
+      2710
+    ],
+    "orient": {
+      "s0": 0.878,
+      "s180": 0.919,
+      "n0": 1,
+      "n180": 1,
+      "t0": "215",
+      "t180": "215",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "el-mezdi-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      102,
+      511,
+      1883,
+      3402
+    ],
+    "out": [
+      1781,
+      2891
+    ],
+    "orient": {
+      "s0": 1.123,
+      "s180": 1.08,
+      "n0": 7,
+      "n180": 7,
+      "t0": "212 ConcadiMondeval(FrancescoLardll Punta Lastoi Torrioni di Mondeval Spiz de Mondeval TorreMarcella Supertegolina Punta",
+      "t180": "Supertegolina Punta Lastoi TorreMarcella Spizde Mondeval Torrioni di Mondevat Punta Lastoi Conca di Mondeval loFrancesco",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "el-mezdi-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      14,
+      802,
+      1884,
+      3493
+    ],
+    "out": [
+      1870,
+      2691
+    ],
+    "orient": {
+      "s0": 11.669,
+      "s180": 11.681,
+      "n0": 44,
+      "n180": 46,
+      "t0": "218 Abstieg: Nach Nordosten queren bis man die bis zum Ende der Route.30m,6a+. 30m,6b+SL7:Schone,senkrechteSLAusdauer ge",
+      "t180": "Lastonidi Formin LASTONIDIFORMIN TORREMARCELLA(2229m) Gerollrinnefuhrt,Uber die man zuruck zumEi stieg gelangt.Zuruck zu",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "fante-di-cuori-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      627,
+      1884,
+      3323
+    ],
+    "out": [
+      1884,
+      2696
+    ],
+    "orient": {
+      "s0": 11.654,
+      "s180": 11.655,
+      "n0": 42,
+      "n180": 45,
+      "t0": "182 fuhrt zuruck zum Parkplatz. man auf den Weg der Lagazuoi-Tunnel stont: er Abstieg: Nach rechts auf der Cengia Martin",
+      "t180": "Falzarego-Tofane-Cinque Torri KLEINER LAGAZUOI 9.ORIZZONTIDIGLORIA(S) R.Galvagni.FilippiG.Mittemperghr[2005) Lange:280m(",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "fante-di-cuori-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      31,
+      1037,
+      1836,
+      3387
+    ],
+    "out": [
+      1805,
+      2350
+    ],
+    "orient": {
+      "s0": 0.887,
+      "s180": 1.026,
+      "n0": 3,
+      "n180": 4,
+      "t0": "35m 5a 5c",
+      "t180": "6a 55m 45m 5c",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "fante-di-cuori-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      20,
+      676,
+      1713,
+      3126
+    ],
+    "out": [
+      1693,
+      2450
+    ],
+    "orient": {
+      "s0": 0.902,
+      "s180": 0.891,
+      "n0": 6,
+      "n180": 6,
+      "t0": "FantediCuoriFrancescoLeardil ufdem iegbis Btdie chtsbis Meter",
+      "t180": "Meter chts bis oBtdie ieg bis Aufdem FantediCuori(FrancescoLeardil",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "finche-ce-vita-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      809,
+      1884,
+      3589
+    ],
+    "out": [
+      1884,
+      2780
+    ],
+    "orient": {
+      "s0": 1.169,
+      "s180": 1.39,
+      "n0": 6,
+      "n180": 16,
+      "t0": "111 +99 20m 5b 55m 25m",
+      "t180": "einfach 30ml 5c! 30m 55m 7a+ 5b 20m 20m 4c 30m 30mg 6b+ 30m 35m 111",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "finche-ce-vita-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      922,
+      1884,
+      3615
+    ],
+    "out": [
+      1884,
+      2693
+    ],
+    "orient": {
+      "s0": 6.612,
+      "s180": 6.7,
+      "n0": 28,
+      "n180": 33,
+      "t0": "115 Archiv Bernard lich einfacher. Material:12Expressschlingen Schwierigkeit: 6a+(6a obl./S1/ Lange: 165m (6SL) Von oben",
+      "t180": "13.BLADE RUNNER (N) Roly Galvagni (1998) Von oben eingerichtet Lange:185m (5SL) Schwierigkeit:6b+/S1/1 Material:15 Expre",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "finche-ce-vita-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      40,
+      747,
+      1791,
+      3414
+    ],
+    "out": [
+      1751,
+      2667
+    ],
+    "orient": {
+      "s0": 1.207,
+      "s180": 1.282,
+      "n0": 6,
+      "n180": 12,
+      "t0": "117 13 I+e9 25m 6a+ 6ai",
+      "t180": "14b 5a1 25m中 6ai 30m 6a+ 25m 35m 6a+ 10 13 117",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "finlandia-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      810,
+      1884,
+      3499
+    ],
+    "out": [
+      1884,
+      2689
+    ],
+    "orient": {
+      "s0": 10.178,
+      "s180": 10.22,
+      "n0": 25,
+      "n180": 27,
+      "t0": "210 Seillangen. mit Abseilringl.Eine 40m Seillangeoder zwei 20m Abstieg: Am Gipfel nach Norden abseilen [Kette der senkr",
+      "t180": "Falzarego-Tofane-Cinque Torri CINQUE TORRI 6.FINLANDIA(O) W.Gstrein,M.Jokinen(1959) Lange:125m(5SL) Schwierigkeit:6b(6ao",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "finlandia-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      137,
+      503,
+      1884,
+      3402
+    ],
+    "out": [
+      1747,
+      2899
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.0,
+      "n0": 0,
+      "n180": 0,
+      "t0": "",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "gaudeamus-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      837,
+      1884,
+      3382
+    ],
+    "out": [
+      1884,
+      2545
+    ],
+    "orient": {
+      "s0": 11.664,
+      "s180": 12.874,
+      "n0": 48,
+      "n180": 60,
+      "t0": "192 SL9:Dem Band nach rechts folgen bis zur Kante. undgelberRissamEnde50m5a,5b SL7:Der Verschneidung folgen,dann nach li",
+      "t180": "Falzarego-Tofane-Cinque Torri COLDEIB0S[2559m] Dann senkrecht an der Kante entlang bis manauf 14.GAUDEAMUS(S) dieVia Ada",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "gaudeamus-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      455,
+      683,
+      1854,
+      3286
+    ],
+    "out": [
+      1399,
+      2603
+    ],
+    "orient": {
+      "s0": 2.439,
+      "s180": 1.277,
+      "n0": 6,
+      "n180": 9,
+      "t0": "5b 30m 5c/A0 Falzarego-Tofane-Cinque Torri 50m einfach",
+      "t180": "einfach 50m 5b 5c/A01 4a 40m 5b 5b1 194",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "gaudeamus-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      41,
+      532,
+      1846,
+      3217
+    ],
+    "out": [
+      1805,
+      2685
+    ],
+    "orient": {
+      "s0": 2.211,
+      "s180": 2.163,
+      "n0": 3,
+      "n180": 3,
+      "t0": "195 SimoneGianesini,Gaudeamus(MarioBrighente)  Tori di Falzarego&Col dei Bos",
+      "t180": "@ Toridi Falzarego&Col dei Bos CSmoneGiansiniGaudeamus(MarioBrighne 195",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "gongolo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      43,
+      1884,
+      3177
+    ],
+    "out": [
+      1884,
+      3134
+    ],
+    "orient": {
+      "s0": 10.422,
+      "s180": 9.214,
+      "n0": 62,
+      "n180": 55,
+      "t0": "Abstieg: Ab dem Gipfel auf der Wegspur bis auf 7.ARCHITETTO-10(O) die Nordseite des Felsturms lein paar Kletter- Sandro ",
+      "t180": "28 Material:8Expressschlingen Schwierigkeit:6c(6a+obl.]/S2/) Lange:80m(4SL) 6a PiergiorgioVidiFederica Mase(1997] 6.GONG",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "gongolo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      755,
+      1629,
+      3173
+    ],
+    "out": [
+      1629,
+      2418
+    ],
+    "orient": {
+      "s0": 0.786,
+      "s180": 0.786,
+      "n0": 1,
+      "n180": 1,
+      "t0": "29",
+      "t180": "29",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "gongolo-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "gugu-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      738,
+      1884,
+      3391
+    ],
+    "out": [
+      1884,
+      2653
+    ],
+    "orient": {
+      "s0": 12.874,
+      "s180": 12.876,
+      "n0": 53,
+      "n180": 62,
+      "t0": "198 auf dem Pfad die andere Seite des Castelletto fuhrt: hier weiter Loch des TunnelsGalleria dei riflettori,der auf dun",
+      "t180": "Falzarego-Tofane-Cinque Torri TOFANE-CINQUE TORRI Routen zumKennenlernen. ZUGANG 1985m Hohe.Hier dem Weg Nr.412 zur Scha",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "gugu-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      713,
+      1884,
+      3606
+    ],
+    "out": [
+      1884,
+      2893
+    ],
+    "orient": {
+      "s0": 2.599,
+      "s180": 2.814,
+      "n0": 17,
+      "n180": 27,
+      "t0": "6a+ 26m 1+e9 25m 7a+ +99 16a+ 15m 139 39 35m袋 +39 6a 25mb 22m号 15mg Abstiegsweg",
+      "t180": "Abstiegsweg 25m 15m 6b 22m 10a + 6+ 35m克 30m 16c 30m 15m+ 6a+ 6b+ 35m $15m 7a+ 6a+ 25m Bard 35m 6a+1 26m> 6a 6a+ 24mgl 6",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "gugu-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      78,
+      676,
+      1784,
+      3405
+    ],
+    "out": [
+      1706,
+      2729
+    ],
+    "orient": {
+      "s0": 0.949,
+      "s180": 2.239,
+      "n0": 2,
+      "n180": 3,
+      "t0": "202 Gugu[OFrancesco Leardi",
+      "t180": "Falzarego-Tofane-Cinque Torri GuguFrancesco Leardi] 202",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "hakuna-matata-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      85,
+      1182,
+      1884,
+      3309
+    ],
+    "out": [
+      1799,
+      2127
+    ],
+    "orient": {
+      "s0": 10.21,
+      "s180": 12.817,
+      "n0": 29,
+      "n180": 43,
+      "t0": "87 SL8:Einfach25m(StandanFelskopfe] SL7:6a+,25m(4BH+2BHamStand) SL5:6a+,30m(4 BH+1NH,1BH und1Sanduhr SL4:6b,35m[8BH+1NH+",
+      "t180": "20.HAKUNAMATATA(S) PaoloVivianFrancescoMaffeiundMarcoMaganzn Brentagruppe [2011] wegSOSAT 2al Lange:250m(8SL) 25m Schwie",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "hakuna-matata-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      1308,
+      1705,
+      3351
+    ],
+    "out": [
+      1705,
+      2043
+    ],
+    "orient": {
+      "s0": 0.864,
+      "s180": 0.872,
+      "n0": 1,
+      "n180": 1,
+      "t0": "HakunaMatata (Maganzini]",
+      "t180": "HakunaMatata (Maganzinil",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "i-violinisti-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      28,
+      815,
+      1884,
+      3213
+    ],
+    "out": [
+      1856,
+      2398
+    ],
+    "orient": {
+      "s0": 7.659,
+      "s180": 7.689,
+      "n0": 20,
+      "n180": 22,
+      "t0": "53 Abstieg:Abseilen uber die Route. Lange:130m.(4SL) Material:11Expressschlingen Franco Nicolini,Davide Galizzi[2012] Sc",
+      "t180": "21.TRILLY BLACK&WHITE(N) Schwierigkeit:6b/S1/l Franco Nicolini,DavideGalizzi (201) Material:10 Expressschlingen Lange:15",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "ieri-oggi-domani-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      74,
+      817,
+      1884,
+      3694
+    ],
+    "out": [
+      1810,
+      2877
+    ],
+    "orient": {
+      "s0": 1.287,
+      "s180": 1.413,
+      "n0": 13,
+      "n180": 18,
+      "t0": "243 1+39 wgt 1e9 中WBE $40m 5b 30m 6a+ 45m 40m起 13a 15m",
+      "t180": "15m 13a 30m 40ml 45m 6a+ 30m 5b 40m 15a 38m 6a 18m 6c+ 25m 35m 6a 243",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "ieri-oggi-domani-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      963,
+      1884,
+      3467
+    ],
+    "out": [
+      1884,
+      2504
+    ],
+    "orient": {
+      "s0": 8.082,
+      "s180": 9.27,
+      "n0": 48,
+      "n180": 59,
+      "t0": "gerichtet. Achtung:die letzte SL ist nicht zum Abseilen ein- eingerichtet.Schon und ausdauernd. schen Stil und spater vo",
+      "t180": "Moiazza-San Sebastiano-Tamer TAMER-VORBAUWEST ZUGANG: Ab Agordobergaufin Richtung Duranpass bis zum Pian di Caleda und a",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "ieri-oggi-domani-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      823,
+      1865,
+      3322
+    ],
+    "out": [
+      1865,
+      2499
+    ],
+    "orient": {
+      "s0": 1.695,
+      "s180": 1.856,
+      "n0": 32,
+      "n180": 51,
+      "t0": "251 16a 5a 20m 1+e9 16b+ 6a+ 39 15m 15m 99 15m中 45m 15c +39 25m $25m +991 +99 22m 6a 25m气 facile 5c+ 10me 23m 667 15m 20",
+      "t180": "30m 5cl 5c 156 15m 20m 6b 15mc 23m 150* facile 30m 6a 25m 20m 15c $22m 166 66+ 30me 6b+ 420m 5c 25m 25m 20m 5c+ 5al 25m ",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "il-fuoco-fra-le-nuvole-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      1127,
+      1884,
+      3143
+    ],
+    "out": [
+      1884,
+      2016
+    ],
+    "orient": {
+      "s0": 8.836,
+      "s180": 8.8,
+      "n0": 20,
+      "n180": 17,
+      "t0": "Rosengartengruppe GRANFERMEDA[2080m] 4.ILFUOCOFRALENUVOLE(S) Fabio Giongo (2009] Lange:140m(5SL) Schwierigkeit:6a+(5cobl",
+      "t180": "78 die Route abzuseilen. Abstieg:Es empfiehlt sich.mit 60 m Seilen uber EinstiegBHinderWand sichtbar.030Std ein kurzes S",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "il-fuoco-fra-le-nuvole-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      121,
+      790,
+      1830,
+      3357
+    ],
+    "out": [
+      1709,
+      2567
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.0,
+      "n0": 0,
+      "n180": 0,
+      "t0": "",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "in-rispetto-del-passato-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      7,
+      1140,
+      1748,
+      3244
+    ],
+    "out": [
+      1741,
+      2104
+    ],
+    "orient": {
+      "s0": 11.538,
+      "s180": 12.861,
+      "n0": 34,
+      "n180": 41,
+      "t0": "56 senkrechte Abseillange auf die erste Terrasse: auf das Band darunter abseilen und eine weitere, zum ersten Abseilstan",
+      "t180": "Brentagruppe BRENTAALTA[2800m] Die Brenta Alta ist beruhmt fur die Routen der Nordostwand,von der Detassis Uber die Goge",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "in-rispetto-del-passato-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      95,
+      928,
+      1884,
+      3301
+    ],
+    "out": [
+      1789,
+      2373
+    ],
+    "orient": {
+      "s0": 0.783,
+      "s180": 0.784,
+      "n0": 1,
+      "n180": 3,
+      "t0": "57",
+      "t180": "nab eine 57",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "in-safta-ft-ci-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      16,
+      136,
+      1884,
+      3308
+    ],
+    "out": [
+      1868,
+      3172
+    ],
+    "orient": {
+      "s0": 11.191,
+      "s180": 11.179,
+      "n0": 16,
+      "n180": 15,
+      "t0": "Brentagruppe SPALLONEIRENE[2350m] 18.INSAFTAFTCI(SW) Piergiorgio Vidi,Marco Burrini [1993] Lange:120m[6SL] Schwierigkeit",
+      "t180": "Abstieg:Abseilen uber die Route. WandfuB,nichtweitvonderHutte.1.15Std. la und dem Weg zur Brenteihutte folgen bis zum Zu",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "in-safta-ft-ci-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      82,
+      831,
+      1875,
+      3276
+    ],
+    "out": [
+      1793,
+      2445
+    ],
+    "orient": {
+      "s0": 0.765,
+      "s180": 0.784,
+      "n0": 1,
+      "n180": 1,
+      "t0": "45",
+      "t180": "45",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "kirkaemasun-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      188,
+      999,
+      1831,
+      3227
+    ],
+    "out": [
+      1643,
+      2228
+    ],
+    "orient": {
+      "s0": 12.736,
+      "s180": 12.857,
+      "n0": 34,
+      "n180": 40,
+      "t0": "36 Hutte. sun,schwierigerl: Material:10 Expressschlingen Schwierigkeit:6c(6bobt.//S2/] Lange:225m(7SL) PiergiorgioVidFed",
+      "t180": "Brentagruppe CASTELLETTO INFERIORE DI VALLESINELL 13.VIADELL'INGEGNERE(S) Abstieg: Abseilen uber die Kamine des No Pierg",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "kirkaemasun-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      1071,
+      1709,
+      3443
+    ],
+    "out": [
+      1709,
+      2372
+    ],
+    "orient": {
+      "s0": 1.219,
+      "s180": 1.322,
+      "n0": 8,
+      "n180": 14,
+      "t0": "37 P40m 199 45m cengia 16c 16a 25m单",
+      "t180": "25mg 175a 28m 16a 申28m 6c 35m 16b cengia 45m 7i24m 5b7 40m 37",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "la-crusc-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      750,
+      1884,
+      3464
+    ],
+    "out": [
+      1884,
+      2714
+    ],
+    "orient": {
+      "s0": 10.181,
+      "s180": 10.318,
+      "n0": 27,
+      "n180": 35,
+      "t0": "220 5a 2a 5c/6a Turms. Dieser fuhrt schnell zuruck zum Einstieg. Hochebenen bis zu dem Pfad in der Nordrinne des Abstieg",
+      "t180": "2. NIKIBI (W) MarioDibona,Gretchen Alexander(2002) di Formin Lange:300m(9SL) Schwierigkeit:6b+(6aobl.//S2/) Material:12E",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "la-crusc-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      717,
+      1884,
+      3346
+    ],
+    "out": [
+      1884,
+      2629
+    ],
+    "orient": {
+      "s0": 10.293,
+      "s180": 10.365,
+      "n0": 33,
+      "n180": 37,
+      "t0": "226 tinal auf dem gut erkennbaren Platz auf der lin- Zustieg: Ca.200m vor dem Giau Pass (Seite Cor- Rchtur sagen. Abseil",
+      "t180": "PUNTALASTOIDEFORMIN(2657m) Lastoni di Formin ken Strafenseite parken. Jetzt dem Weg Nr.436 4.REARTU(S) jerig in Richtung",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "la-crusc-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      886,
+      1884,
+      3469
+    ],
+    "out": [
+      1884,
+      2583
+    ],
+    "orient": {
+      "s0": 0.897,
+      "s180": 0.913,
+      "n0": 1,
+      "n180": 1,
+      "t0": "225",
+      "t180": "225",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "la-gioventu-dei-vecchi-eroi-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      897,
+      1882,
+      3094
+    ],
+    "out": [
+      1882,
+      2197
+    ],
+    "orient": {
+      "s0": 10.281,
+      "s180": 10.448,
+      "n0": 30,
+      "n180": 46,
+      "t0": "ren.Stets jedochmitdemBewusstseindass und die unglaubliche Freude, wenn die Schwie- gabesviele,genausogro waren jedochAn",
+      "t180": "Brentagruppe CAMPANILETERESA DerCampanileTereaistinchnerFelstumdrabgeetonderWanddsCrozde emporragt,Man erreichtihn einfa",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "la-gioventu-dei-vecchi-eroi-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      119,
+      1811,
+      3390
+    ],
+    "out": [
+      1811,
+      3271
+    ],
+    "orient": {
+      "s0": 1.319,
+      "s180": 1.393,
+      "n0": 12,
+      "n180": 15,
+      "t0": "55 +891 5b! mnachste 16a+ 15c dweiter jnesia der Cn bder Cim 197 delRifug",
+      "t180": "delRifugl 461 bder Cim .Ostenz derCin bis auf& dweitera 15c 6a+ mnachst einenMan 5bh 16a+ 24 55",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "la-grande-guerra-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      738,
+      1884,
+      3391
+    ],
+    "out": [
+      1884,
+      2653
+    ],
+    "orient": {
+      "s0": 12.874,
+      "s180": 12.876,
+      "n0": 53,
+      "n180": 62,
+      "t0": "198 auf dem Pfad die andere Seite des Castelletto fuhrt: hier weiter Loch des TunnelsGalleria dei riflettori,der auf dun",
+      "t180": "Falzarego-Tofane-Cinque Torri TOFANE-CINQUE TORRI Routen zumKennenlernen. ZUGANG 1985m Hohe.Hier dem Weg Nr.412 zur Scha",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "la-grande-guerra-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      15,
+      706,
+      1884,
+      3360
+    ],
+    "out": [
+      1869,
+      2654
+    ],
+    "orient": {
+      "s0": 0.892,
+      "s180": 0.908,
+      "n0": 1,
+      "n180": 1,
+      "t0": "200",
+      "t180": "200",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "la-ruga-della-madonnina-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      7,
+      1140,
+      1748,
+      3244
+    ],
+    "out": [
+      1741,
+      2104
+    ],
+    "orient": {
+      "s0": 11.538,
+      "s180": 12.861,
+      "n0": 34,
+      "n180": 41,
+      "t0": "56 senkrechte Abseillange auf die erste Terrasse: auf das Band darunter abseilen und eine weitere, zum ersten Abseilstan",
+      "t180": "Brentagruppe BRENTAALTA[2800m] Die Brenta Alta ist beruhmt fur die Routen der Nordostwand,von der Detassis Uber die Goge",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "la-ruga-della-madonnina-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      95,
+      928,
+      1884,
+      3301
+    ],
+    "out": [
+      1789,
+      2373
+    ],
+    "orient": {
+      "s0": 0.783,
+      "s180": 0.784,
+      "n0": 1,
+      "n180": 3,
+      "t0": "57",
+      "t180": "nab eine 57",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "lady-castelli-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      28,
+      815,
+      1884,
+      3213
+    ],
+    "out": [
+      1856,
+      2398
+    ],
+    "orient": {
+      "s0": 7.659,
+      "s180": 7.689,
+      "n0": 20,
+      "n180": 22,
+      "t0": "53 Abstieg:Abseilen uber die Route. Lange:130m.(4SL) Material:11Expressschlingen Franco Nicolini,Davide Galizzi[2012] Sc",
+      "t180": "21.TRILLY BLACK&WHITE(N) Schwierigkeit:6b/S1/l Franco Nicolini,DavideGalizzi (201) Material:10 Expressschlingen Lange:15",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "le-soleil-te-regarde-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      86,
+      1884,
+      3378
+    ],
+    "out": [
+      1884,
+      3292
+    ],
+    "orient": {
+      "s0": 10.168,
+      "s180": 11.492,
+      "n0": 27,
+      "n180": 33,
+      "t0": "97 6c+/A0 Griffenbis zumStand.35m,6a stande.45m,6a+ SL5: Sehr schon, im oberen Teil lange Hakenab- m,6c. SL4:TraumhafteS",
+      "t180": "Brentagruppe PUNTEDICAMPIGLIO[2500m] 19.LESOLEILTE REGARDE(S) 35m BrunoFrraaurizio Cramroi,carCmn 200] weg SOSAT Lange:2",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "le-soleil-te-regarde-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      24,
+      926,
+      1752,
+      3277
+    ],
+    "out": [
+      1728,
+      2351
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.778,
+      "n0": 0,
+      "n180": 1,
+      "t0": "",
+      "t180": "47",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "lueckenbuesser-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      33,
+      941,
+      1884,
+      3373
+    ],
+    "out": [
+      1851,
+      2432
+    ],
+    "orient": {
+      "s0": 1.83,
+      "s180": 3.197,
+      "n0": 33,
+      "n180": 41,
+      "t0": "254 Scarpa-Gurekian aRifugio 2668 Snaure 09 2762 Caure deFuoriC 2844A Lastei d'Agner Biasin Biv.n 2617 A2872 pns Monte A",
+      "t180": "AGNER Einekaum bekannte,abensehrschone,unberuhrteZoneDie Scarpa Hutte istderStartpunkf den Zustieg zum Klettersteig Stel",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "lueckenbuesser-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      90,
+      909,
+      1879,
+      3481
+    ],
+    "out": [
+      1789,
+      2572
+    ],
+    "orient": {
+      "s0": 11.443,
+      "s180": 11.527,
+      "n0": 31,
+      "n180": 35,
+      "t0": "256 197 199 dem Ende der SL5 uber den Klettersteig absteigen. Abstieg: Ab dem Ende der SL4 abseilen oder ab am Einstiegl",
+      "t180": "Agner PIOMBIDEILASTEI 1.FIORELLINO(SE) EPellegrini&C.(2013) Lange:250m(5SL) Schwierigkeit:5b/SR2/l Material:10 Expresssc",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "lueckenbuesser-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      58,
+      984,
+      1884,
+      3469
+    ],
+    "out": [
+      1826,
+      2485
+    ],
+    "orient": {
+      "s0": 10.119,
+      "s180": 10.142,
+      "n0": 23,
+      "n180": 24,
+      "t0": "258 +09 Abstieg:Abseilen Piombidei Laster und durch die Talmulde bis zum Fug der Wand kaum sichtbaren Pfad links um eine",
+      "t180": "2.SE SVITINON BUCA (SO) G.Dal Pozzo und M.Fontana Lange:200m(4SL) Schwierigkeit:7a(6cobl./SR2/ Material:10 Expressschlin",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "moondance-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      53,
+      921,
+      1884,
+      3214
+    ],
+    "out": [
+      1831,
+      2293
+    ],
+    "orient": {
+      "s0": 8.005,
+      "s180": 9.235,
+      "n0": 37,
+      "n180": 38,
+      "t0": "79 ASL4:abS1zumBoden,25m ASL3:abS2bisS1,40m ASL2:abS4bisS2.40m ASL1:abS5bisS4,40m auchdas Abseilen: Links zuruck zum Ein",
+      "t180": "Brentagruppe CIMAUOMO[2543m] 30.MOONDANCE(W) Dimitri Bellomi,Michele Lucchini (2019) Lange:200m(6SL) Schwierigkeit:6c/S2",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "moondance-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      130,
+      1140,
+      1857,
+      3262
+    ],
+    "out": [
+      1727,
+      2122
+    ],
+    "orient": {
+      "s0": 0.728,
+      "s180": 0.786,
+      "n0": 1,
+      "n180": 1,
+      "t0": "65",
+      "t180": "65",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "occhi-dacqua-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      92,
+      846,
+      1866,
+      3426
+    ],
+    "out": [
+      1774,
+      2580
+    ],
+    "orient": {
+      "s0": 10.337,
+      "s180": 10.4,
+      "n0": 33,
+      "n180": 36,
+      "t0": "Abstieg:Abseilen. der Via Gogna aus dem Jahr 1968. folgenbiszumEinstieg gleichlinksderRiss-Linie unter der Wand.Ohne Sch",
+      "t180": "Marmolada TORREDELFORMENTON[2760m] 4.OCCHID'ACQUA (S) M.Bozzetta,C.Carpella (2015) Lange:210m(8SL) Schwierigkeit:7b(6cob",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "occhi-dacqua-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      33,
+      675,
+      1706,
+      3298
+    ],
+    "out": [
+      1673,
+      2623
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.0,
+      "n0": 0,
+      "n180": 0,
+      "t0": "",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "occhio-becco-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      1036,
+      1884,
+      3449
+    ],
+    "out": [
+      1884,
+      2413
+    ],
+    "orient": {
+      "s0": 8.919,
+      "s180": 8.84,
+      "n0": 23,
+      "n180": 18,
+      "t0": "Rosengartengruppe ZOCCOLO DELLASELVAGGIA Schoner, alleinstehender Felsturm, der sich genau gegenuber der Gardeccia Hutte",
+      "t180": "76 Abstieg:Abseilen uber die Route. unter die Felsen,sondern nach rechts in Richtung deccial.DemSteinmannchenfolgen,aber",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "occhio-becco-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      20,
+      1004,
+      1884,
+      3506
+    ],
+    "out": [
+      1864,
+      2502
+    ],
+    "orient": {
+      "s0": 0.637,
+      "s180": 0.0,
+      "n0": 1,
+      "n180": 0,
+      "t0": "77",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "odio-la-guerra-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      877,
+      1884,
+      3464
+    ],
+    "out": [
+      1884,
+      2587
+    ],
+    "orient": {
+      "s0": 7.745,
+      "s180": 10.197,
+      "n0": 28,
+      "n180": 30,
+      "t0": "781 15b 6a/b +e9！ +q91 中20m 16c/A0 28m电 6b+/A0 Abstieg 35m sichtbar. AmEinstieg gibtes einNamensschild,dererste biszumWa",
+      "t180": "11.ODIO LAGUERRA(S) M.Dibona,A.Bacchin Lange:200m(6SL) Schwierigkeit:6c(6bobl.)/S2/] Material:12Expressschlingen,60mSeil",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "orizzonti-di-gloria-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      627,
+      1884,
+      3323
+    ],
+    "out": [
+      1884,
+      2696
+    ],
+    "orient": {
+      "s0": 11.654,
+      "s180": 11.655,
+      "n0": 42,
+      "n180": 45,
+      "t0": "182 fuhrt zuruck zum Parkplatz. man auf den Weg der Lagazuoi-Tunnel stont: er Abstieg: Nach rechts auf der Cengia Martin",
+      "t180": "Falzarego-Tofane-Cinque Torri KLEINER LAGAZUOI 9.ORIZZONTIDIGLORIA(S) R.Galvagni.FilippiG.Mittemperghr[2005) Lange:280m(",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "orizzonti-di-gloria-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      31,
+      1037,
+      1836,
+      3387
+    ],
+    "out": [
+      1805,
+      2350
+    ],
+    "orient": {
+      "s0": 0.887,
+      "s180": 1.026,
+      "n0": 3,
+      "n180": 4,
+      "t0": "35m 5a 5c",
+      "t180": "6a 55m 45m 5c",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "orizzonti-di-gloria-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      20,
+      676,
+      1713,
+      3126
+    ],
+    "out": [
+      1693,
+      2450
+    ],
+    "orient": {
+      "s0": 0.902,
+      "s180": 0.891,
+      "n0": 6,
+      "n180": 6,
+      "t0": "FantediCuoriFrancescoLeardil ufdem iegbis Btdie chtsbis Meter",
+      "t180": "Meter chts bis oBtdie ieg bis Aufdem FantediCuori(FrancescoLeardil",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "pachia-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      738,
+      1884,
+      3391
+    ],
+    "out": [
+      1884,
+      2653
+    ],
+    "orient": {
+      "s0": 12.874,
+      "s180": 12.876,
+      "n0": 53,
+      "n180": 62,
+      "t0": "198 auf dem Pfad die andere Seite des Castelletto fuhrt: hier weiter Loch des TunnelsGalleria dei riflettori,der auf dun",
+      "t180": "Falzarego-Tofane-Cinque Torri TOFANE-CINQUE TORRI Routen zumKennenlernen. ZUGANG 1985m Hohe.Hier dem Weg Nr.412 zur Scha",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "pachia-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      15,
+      706,
+      1884,
+      3360
+    ],
+    "out": [
+      1869,
+      2654
+    ],
+    "orient": {
+      "s0": 0.892,
+      "s180": 0.908,
+      "n0": 1,
+      "n180": 1,
+      "t0": "200",
+      "t180": "200",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "parole-e-pensieri-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      554,
+      1845,
+      3291
+    ],
+    "out": [
+      1845,
+      2737
+    ],
+    "orient": {
+      "s0": 11.394,
+      "s180": 10.214,
+      "n0": 27,
+      "n180": 28,
+      "t0": "208 15b/c 5a/b 25m links und bergauf bis zur Seilbahnstation. steigen kann.Weiteruber einfaches Gelande nach 5b/c darauf",
+      "t180": "TOFANA DI MEZZO-PILASTRO ZESTA 5.PAROLEEPENSIERI(SO) M.Dibona, (2019] Lange:250m(7SL) Schwierigkeit:6b+(6a+obl.)/S2/ll T",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "parole-e-pensieri-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      127,
+      682,
+      1790,
+      3247
+    ],
+    "out": [
+      1663,
+      2565
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.0,
+      "n0": 0,
+      "n180": 0,
+      "t0": "",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "pisolo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      43,
+      1884,
+      3177
+    ],
+    "out": [
+      1884,
+      3134
+    ],
+    "orient": {
+      "s0": 10.422,
+      "s180": 9.214,
+      "n0": 62,
+      "n180": 55,
+      "t0": "Abstieg: Ab dem Gipfel auf der Wegspur bis auf 7.ARCHITETTO-10(O) die Nordseite des Felsturms lein paar Kletter- Sandro ",
+      "t180": "28 Material:8Expressschlingen Schwierigkeit:6c(6a+obl.]/S2/) Lange:80m(4SL) 6a PiergiorgioVidiFederica Mase(1997] 6.GONG",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "pisolo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      755,
+      1629,
+      3173
+    ],
+    "out": [
+      1629,
+      2418
+    ],
+    "orient": {
+      "s0": 0.786,
+      "s180": 0.786,
+      "n0": 1,
+      "n180": 1,
+      "t0": "29",
+      "t180": "29",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "pisolo-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "primi-passi-da-primo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      816,
+      1870,
+      3185
+    ],
+    "out": [
+      1870,
+      2369
+    ],
+    "orient": {
+      "s0": 10.223,
+      "s180": 10.157,
+      "n0": 28,
+      "n180": 25,
+      "t0": "Brentagruppe CASTELLETTO INFERIORE DI MEZZO 16.PRIMIPASSIDAPRIMO(S) Piergiorgio Vidi Sandro Vidi,weitere [2008] Lange:20",
+      "t180": "07 die Wand liegt sofort aufderlinken Seite. baren Weg nach Vallesinella,weiterauf dem Weg Zustieg: Ab Madonna di Campig",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "primi-passi-da-primo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      149,
+      801,
+      1884,
+      3367
+    ],
+    "out": [
+      1735,
+      2566
+    ],
+    "orient": {
+      "s0": 1.235,
+      "s180": 1.252,
+      "n0": 9,
+      "n180": 10,
+      "t0": "28m 15c 26m 16a 18m# 16a 5b 40m 41",
+      "t180": "50 40m 56 6a 25m 991 16a 26m 15c 28m",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "quinto-e-lina-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      3,
+      908,
+      1772,
+      2903
+    ],
+    "out": [
+      1769,
+      1995
+    ],
+    "orient": {
+      "s0": 10.377,
+      "s180": 10.281,
+      "n0": 36,
+      "n180": 31,
+      "t0": "2.QUINTOELINA(W) Giuseppe Malfat,Omar Oprand 1998) Lange:220m(7SL) Schwierigkeit:6a+(6a obl./S1/l Material:14Expressschl",
+      "t180": "20 nach Vallesinella (ca.1Std.J. aus der Wand aussteigen (40m,ba+dann ) ses,dann linkszumStand [30m,5c) SL6: Links auf d",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "quinto-e-lina-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      10,
+      1263,
+      1705,
+      3404
+    ],
+    "out": [
+      1695,
+      2141
+    ],
+    "orient": {
+      "s0": 0.742,
+      "s180": 0.709,
+      "n0": 1,
+      "n180": 1,
+      "t0": "21",
+      "t180": "21",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "quinto-e-lina-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "raponzolo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      82,
+      43,
+      1884,
+      3237
+    ],
+    "out": [
+      1802,
+      3194
+    ],
+    "orient": {
+      "s0": 11.632,
+      "s180": 11.617,
+      "n0": 64,
+      "n180": 57,
+      "t0": "15.RAPONZOLO(S) MartinoMaffei,PiergiorgioVidi1986.DanachmitBH rentagruppe eingerichtet von Piergiorgio Vidiund Alberto V",
+      "t180": "SL5:SchonegelbeVerschneidung iberdem Stand. einrichtenkann.45m,5adurechgehend einerGerolterrasse,womanbequemden Stand re",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "raponzolo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      223,
+      1006,
+      1745,
+      3202
+    ],
+    "out": [
+      1522,
+      2196
+    ],
+    "orient": {
+      "s0": 4.146,
+      "s180": 2.817,
+      "n0": 23,
+      "n180": 17,
+      "t0": "Vorsprunge.Nach dem Grasband in Richtung Ka- min und im Kamin bis ans Ende,wo man den Stand auf einem Gerollband einrich",
+      "t180": "ist zuruck ander Tuckett Hutte. CAl-Weg Nr.316.Kurz darauf nach links und man Pfad mit ein paar einfachen Kletterpassage",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "riccardo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      138,
+      950,
+      1884,
+      3277
+    ],
+    "out": [
+      1746,
+      2327
+    ],
+    "orient": {
+      "s0": 10.097,
+      "s180": 10.126,
+      "n0": 21,
+      "n180": 23,
+      "t0": "Abstieg: Abseilen uber die Route, hat, sind die Haken der Route sichtbar. ohne Haken, sobald man das erste Band erreicht",
+      "t180": "Brentagruppe CIMAFONTANEFREDDE[2100m] 27.RICCARDO AntonioZanetti,Giorgio Bonvecchio(2012)] Lange:395m.(11SL) Schwierigke",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "riccardo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      788,
+      1771,
+      2861
+    ],
+    "out": [
+      1771,
+      2073
+    ],
+    "orient": {
+      "s0": 0.786,
+      "s180": 0.783,
+      "n0": 1,
+      "n180": 1,
+      "t0": "59",
+      "t180": "59",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "ruben-gonzales-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      41,
+      899,
+      1874,
+      3422
+    ],
+    "out": [
+      1833,
+      2523
+    ],
+    "orient": {
+      "s0": 10.102,
+      "s180": 11.336,
+      "n0": 22,
+      "n180": 23,
+      "t0": "176 5a uber Wiesen bis zumFalzarego Pass absteigen Abstieg: Uber den Rucken aufsteigen und dann zum Einstieg.0.30 Std. C",
+      "t180": "Falzarego-Tofane-Cinque Torri COSTON D'AVERAU-COL DE LIMEDES 6.RUBENGONZALES(W) R.Galvagni,M.Maceri(2012) Lange:270m(8SL",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "ruben-gonzales-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      656,
+      1884,
+      3753
+    ],
+    "out": [
+      1884,
+      3097
+    ],
+    "orient": {
+      "s0": 1.277,
+      "s180": 1.486,
+      "n0": 13,
+      "n180": 20,
+      "t0": "181 5C 5b 15mk 35m 6av 20m电 4a 25m 30m起 99 W09 35m克",
+      "t180": "35m 30m 35m 15a 30m 60m 6b 15a 30ml 25m ta' 20m电 6a' 35m 30m 15mk 50m 35mk 5b/c 181",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "second-life-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      42,
+      764,
+      1874,
+      3280
+    ],
+    "out": [
+      1832,
+      2516
+    ],
+    "orient": {
+      "s0": 12.857,
+      "s180": 12.871,
+      "n0": 41,
+      "n180": 43,
+      "t0": "168 Verlauf: Wandfu.0.45Std. beginnt oberhalbeinerNische,alterFelshaken am dem Weg bleiben bis zum Einstieg der Route, s",
+      "t180": "Falzarego-Tofane-Cinque Torri CASTELLODELSETTSASS[2570m] 1.SOLEEMETALLO(S) TizianRavenamanueleSefan S.Cannarella,G.P.Ros",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "second-life-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      783,
+      1859,
+      3467
+    ],
+    "out": [
+      1859,
+      2684
+    ],
+    "orient": {
+      "s0": 2.803,
+      "s180": 2.823,
+      "n0": 18,
+      "n180": 19,
+      "t0": "169 Valparola Huttefuhrt tenbuchl.4meinfach der Richtung BH_40m.4c,4a. rechts undbrdieschonestrukturierePattein SL5: Die",
+      "t180": "Ringschraube.30m,5c, nanueleStefan Jiegt(BHund Ringschraubel.30m,4c.5c. 5L3: Die Kante anpeilen, dann nach rechts uber e",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "sole-e-metallo-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      42,
+      764,
+      1874,
+      3280
+    ],
+    "out": [
+      1832,
+      2516
+    ],
+    "orient": {
+      "s0": 12.857,
+      "s180": 12.871,
+      "n0": 41,
+      "n180": 43,
+      "t0": "168 Verlauf: Wandfu.0.45Std. beginnt oberhalbeinerNische,alterFelshaken am dem Weg bleiben bis zum Einstieg der Route, s",
+      "t180": "Falzarego-Tofane-Cinque Torri CASTELLODELSETTSASS[2570m] 1.SOLEEMETALLO(S) TizianRavenamanueleSefan S.Cannarella,G.P.Ros",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "sole-e-metallo-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      783,
+      1859,
+      3467
+    ],
+    "out": [
+      1859,
+      2684
+    ],
+    "orient": {
+      "s0": 2.803,
+      "s180": 2.823,
+      "n0": 18,
+      "n180": 19,
+      "t0": "169 Valparola Huttefuhrt tenbuchl.4meinfach der Richtung BH_40m.4c,4a. rechts undbrdieschonestrukturierePattein SL5: Die",
+      "t180": "Ringschraube.30m,5c, nanueleStefan Jiegt(BHund Ringschraubel.30m,4c.5c. 5L3: Die Kante anpeilen, dann nach rechts uber e",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "soloist-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      7,
+      0,
+      1884,
+      3345
+    ],
+    "out": [
+      1877,
+      3345
+    ],
+    "orient": {
+      "s0": 11.674,
+      "s180": 11.542,
+      "n0": 41,
+      "n180": 34,
+      "t0": "8.VIASTEFANOVIDI(SW) Ferrucciound Valter Vidi,Paolo Viviani (2015) Brentagruppe Lange:165m(6SL) Schwierigkeit:6b(6aobb)/",
+      "t180": "30 zum Pfad vom Ruckweg lungreichtein 60mSeil. Schwierigkeit:5c(5aobl./S1) AlbertoDamioli (2004) 10.SOLIST Routen. sichd",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "soloist-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      898,
+      1670,
+      3245
+    ],
+    "out": [
+      1670,
+      2347
+    ],
+    "orient": {
+      "s0": 1.596,
+      "s180": 1.398,
+      "n0": 25,
+      "n180": 15,
+      "t0": "28m zum Weg zum PassoGroste 5b 25m 20m 4a 16b LA PUNTANELLAROCCIA\" 28m中 A6a 15b 25m Ahstieg zu Ful 25m 5c 25m groe Schup",
+      "t180": "31 Zustegsweg vom Groste 5a Schuppe/Kamin 25m 56 25m 15b A6a 28m中 \"LAPUNTA NELAROCCIA 16b 28m zumWegzumPassoGroste 28m",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "soloist-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "spigolo-zero-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      754,
+      1884,
+      3550
+    ],
+    "out": [
+      1884,
+      2796
+    ],
+    "orient": {
+      "s0": 10.465,
+      "s180": 12.87,
+      "n0": 61,
+      "n180": 66,
+      "t0": "SL8:Einfache Felsstufen am Grat bis zum dritten SL7:UberdieKantebiszurgroBen Terrasse.40m 4a Stand.20m,6aA0 ks uber den ",
+      "t180": "Turm.70m.einfach. TOFANADIROZES-PRIMO PILASTRO Cinque Torri 4.SPIGOLOZERO(SE) M.Dibona,A.Nasce,A.Bacchin(2019) muhsamen ",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "spigolo-zero-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      816,
+      1884,
+      3606
+    ],
+    "out": [
+      1884,
+      2790
+    ],
+    "orient": {
+      "s0": 1.242,
+      "s180": 1.362,
+      "n0": 11,
+      "n180": 15,
+      "t0": "207 35m 5c 30m 5b WGE中 w07 eg! einfach 28m 3a",
+      "t180": "$30m 13a 28m einfach 5a 40m 70m +20m 6a 净30m 50m 35m 15c 35m 207",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "spigolo-zero-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      99,
+      729,
+      1841,
+      3525
+    ],
+    "out": [
+      1742,
+      2796
+    ],
+    "orient": {
+      "s0": 2.193,
+      "s180": 2.22,
+      "n0": 2,
+      "n180": 3,
+      "t0": "206 Falzarego-Tofane -",
+      "t180": "Cinque Torri Falzarego-Tofane- 206",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "sturmtruppen-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      957,
+      1884,
+      3571
+    ],
+    "out": [
+      1884,
+      2614
+    ],
+    "orient": {
+      "s0": 11.645,
+      "s180": 11.646,
+      "n0": 42,
+      "n180": 47,
+      "t0": "172 Schlitzes des Goldinger Tunnels. zulassen,Der Stand der SL5 liegt auf Hohe eines ren BH, die keine Zweifel an der Li",
+      "t180": "Falzarego-Tofane-Cinque Torri SASS DESTRIA-HEXENSTEIN[2477m] Richtung Valparotapass ZUSTIEG Ab dem Valparolapass dem Weg",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "sturmtruppen-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      578,
+      1884,
+      3523
+    ],
+    "out": [
+      1884,
+      2945
+    ],
+    "orient": {
+      "s0": 1.251,
+      "s180": 1.418,
+      "n0": 10,
+      "n180": 18,
+      "t0": "171 30m 15c 30m 户25m 6a 40m WOE中 Veinfach 5a",
+      "t180": "5a 50ml /einfach 6a 40m 30m 14c 40m 6a 25m 30m 6a+ 15c 15c 56 新30m 5c/6a 171",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "sturmtruppen-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      697,
+      1871,
+      3618
+    ],
+    "out": [
+      1871,
+      2921
+    ],
+    "orient": {
+      "s0": 1.154,
+      "s180": 1.295,
+      "n0": 7,
+      "n180": 7,
+      "t0": "175 6a+ q/+e9 Fenster Goldinger 5c Variante Richtung Valparolapass",
+      "t180": "Richtung Valparolapass Variante 15b Fenster Goldinger 6a+/6 Tunnel 175",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "the-wall-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      626,
+      1884,
+      3406
+    ],
+    "out": [
+      1884,
+      2780
+    ],
+    "orient": {
+      "s0": 10.39,
+      "s180": 10.473,
+      "n0": 36,
+      "n180": 44,
+      "t0": "188 gen und nach einer kleinen Scharte [West) auf Pfad breiten Kamin (3. Grad, betonierte Haken) abstei- Abstieg:Am Gipf",
+      "t180": "Falzarego-Tofane-Cinque Torri FALZAREGOTURME[2550m] TORREGRANDE TORRE PICCOLA 13.THEWALL(S) 12.BELLAEMONELLA(S) M.Dibona",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "the-wall-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      11,
+      648,
+      1872,
+      3299
+    ],
+    "out": [
+      1861,
+      2651
+    ],
+    "orient": {
+      "s0": 2.186,
+      "s180": 0.919,
+      "n0": 2,
+      "n180": 1,
+      "t0": "190 Falzarego-",
+      "t180": "190",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "tridentina-crusc-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      596,
+      1845,
+      3437
+    ],
+    "out": [
+      1845,
+      2841
+    ],
+    "orient": {
+      "s0": 7.65,
+      "s180": 7.733,
+      "n0": 22,
+      "n180": 27,
+      "t0": "SchartebiszumWandfu,SchritzugamEinsti in Richtung Forcella Giau folgen (45 Min.J.An der ken Strabenseite parken,Jetzt de",
+      "t180": "5.ILOVEMYDOG(S) Abstieg: Den Wegspuren nach Nordosten folgen M Dibona, G.Alexander [2005] bis man nach wenigenMinuten au",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "tridentina-crusc-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      630,
+      1861,
+      3416
+    ],
+    "out": [
+      1861,
+      2786
+    ],
+    "orient": {
+      "s0": 1.387,
+      "s180": 1.67,
+      "n0": 17,
+      "n180": 32,
+      "t0": "677 6c+ 6a 35m 199 25m 5C 25m 6a+ +391 99 25m电 25m 22m 5b 20m 20m",
+      "t180": "20m 5b 5b 25m 5b 25ml 66 16c+ 20m 6ay 48m 80m 6a+ 25m 32m 35m 6D 5a 6a 25ml 5by 30m 6c 35m 30m 6a 6c+ 40ml 30m 5b 5b 229",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "tridentina-crusc-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      58,
+      495,
+      1841,
+      3193
+    ],
+    "out": [
+      1783,
+      2698
+    ],
+    "orient": {
+      "s0": 0.0,
+      "s180": 0.0,
+      "n0": 0,
+      "n180": 0,
+      "t0": "",
+      "t180": "",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "trilly-black-white-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      28,
+      815,
+      1884,
+      3213
+    ],
+    "out": [
+      1856,
+      2398
+    ],
+    "orient": {
+      "s0": 7.659,
+      "s180": 7.689,
+      "n0": 20,
+      "n180": 22,
+      "t0": "53 Abstieg:Abseilen uber die Route. Lange:130m.(4SL) Material:11Expressschlingen Franco Nicolini,Davide Galizzi[2012] Sc",
+      "t180": "21.TRILLY BLACK&WHITE(N) Schwierigkeit:6b/S1/l Franco Nicolini,DavideGalizzi (201) Material:10 Expressschlingen Lange:15",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "ultimatule-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      957,
+      1884,
+      3571
+    ],
+    "out": [
+      1884,
+      2614
+    ],
+    "orient": {
+      "s0": 11.645,
+      "s180": 11.646,
+      "n0": 42,
+      "n180": 47,
+      "t0": "172 Schlitzes des Goldinger Tunnels. zulassen,Der Stand der SL5 liegt auf Hohe eines ren BH, die keine Zweifel an der Li",
+      "t180": "Falzarego-Tofane-Cinque Torri SASS DESTRIA-HEXENSTEIN[2477m] Richtung Valparotapass ZUSTIEG Ab dem Valparolapass dem Weg",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "ultimatule-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      578,
+      1884,
+      3523
+    ],
+    "out": [
+      1884,
+      2945
+    ],
+    "orient": {
+      "s0": 1.251,
+      "s180": 1.418,
+      "n0": 10,
+      "n180": 18,
+      "t0": "171 30m 15c 30m 户25m 6a 40m WOE中 Veinfach 5a",
+      "t180": "5a 50ml /einfach 6a 40m 30m 14c 40m 6a 25m 30m 6a+ 15c 15c 56 新30m 5c/6a 171",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "ultimatule-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      697,
+      1871,
+      3618
+    ],
+    "out": [
+      1871,
+      2921
+    ],
+    "orient": {
+      "s0": 1.154,
+      "s180": 1.295,
+      "n0": 7,
+      "n180": 7,
+      "t0": "175 6a+ q/+e9 Fenster Goldinger 5c Variante Richtung Valparolapass",
+      "t180": "Richtung Valparolapass Variante 15b Fenster Goldinger 6a+/6 Tunnel 175",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "un-altro-giro-di-giostra-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      807,
+      1884,
+      3345
+    ],
+    "out": [
+      1884,
+      2538
+    ],
+    "orient": {
+      "s0": 11.285,
+      "s180": 11.23,
+      "n0": 21,
+      "n180": 19,
+      "t0": "1.UNALTROGIRODIGIOSTRA(W) AlbertoDamioli,Andrea Tocchini(2007) Ritugio Graffer[10] Lange:250m.(7SL) Schwierigkeit:5c[5ao",
+      "t180": "18 3a/t Abstieg:Abdem letztenStandnachrechts,nach einerPlattemitSchriftzugamWandfu8.1.15Std. toe Lina,dannnachlinksmuhsa",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "un-altro-giro-di-giostra-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      55,
+      656,
+      1801,
+      3242
+    ],
+    "out": [
+      1746,
+      2586
+    ],
+    "orient": {
+      "s0": 0.786,
+      "s180": 0.773,
+      "n0": 1,
+      "n180": 1,
+      "t0": "19",
+      "t180": "19",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "un-altro-giro-di-giostra-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "un-indovino-mi-disse-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      7,
+      0,
+      1884,
+      3345
+    ],
+    "out": [
+      1877,
+      3345
+    ],
+    "orient": {
+      "s0": 11.674,
+      "s180": 11.542,
+      "n0": 41,
+      "n180": 34,
+      "t0": "8.VIASTEFANOVIDI(SW) Ferrucciound Valter Vidi,Paolo Viviani (2015) Brentagruppe Lange:165m(6SL) Schwierigkeit:6b(6aobb)/",
+      "t180": "30 zum Pfad vom Ruckweg lungreichtein 60mSeil. Schwierigkeit:5c(5aobl./S1) AlbertoDamioli (2004) 10.SOLIST Routen. sichd",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "un-indovino-mi-disse-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      898,
+      1670,
+      3245
+    ],
+    "out": [
+      1670,
+      2347
+    ],
+    "orient": {
+      "s0": 1.596,
+      "s180": 1.398,
+      "n0": 25,
+      "n180": 15,
+      "t0": "28m zum Weg zum PassoGroste 5b 25m 20m 4a 16b LA PUNTANELLAROCCIA\" 28m中 A6a 15b 25m Ahstieg zu Ful 25m 5c 25m groe Schup",
+      "t180": "31 Zustegsweg vom Groste 5a Schuppe/Kamin 25m 56 25m 15b A6a 28m中 \"LAPUNTA NELAROCCIA 16b 28m zumWegzumPassoGroste 28m",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "un-indovino-mi-disse-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "un-sorriso-per-tutti-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      816,
+      1870,
+      3185
+    ],
+    "out": [
+      1870,
+      2369
+    ],
+    "orient": {
+      "s0": 10.223,
+      "s180": 10.157,
+      "n0": 28,
+      "n180": 25,
+      "t0": "Brentagruppe CASTELLETTO INFERIORE DI MEZZO 16.PRIMIPASSIDAPRIMO(S) Piergiorgio Vidi Sandro Vidi,weitere [2008] Lange:20",
+      "t180": "07 die Wand liegt sofort aufderlinken Seite. baren Weg nach Vallesinella,weiterauf dem Weg Zustieg: Ab Madonna di Campig",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "un-sorriso-per-tutti-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      149,
+      801,
+      1884,
+      3367
+    ],
+    "out": [
+      1735,
+      2566
+    ],
+    "orient": {
+      "s0": 1.235,
+      "s180": 1.252,
+      "n0": 9,
+      "n180": 10,
+      "t0": "28m 15c 26m 16a 18m# 16a 5b 40m 41",
+      "t180": "50 40m 56 6a 25m 991 16a 26m 15c 28m",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-aldo-gross-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      650,
+      1873,
+      3406
+    ],
+    "out": [
+      1873,
+      2756
+    ],
+    "orient": {
+      "s0": 11.451,
+      "s180": 11.419,
+      "n0": 29,
+      "n180": 27,
+      "t0": "Marmolada MAERINS[2250m] wenigerattraktiven Stellen in.den tiefen Kaminen umgehen. 3.VIAALDOGROSS(S) A.Bortoli,A.Mioni (",
+      "t180": "98 Abstieg:Aufdem bequemen Pfad. Einstieg der Route. fuhrt.Weiter bis zum zweiten Sektor, dann den der Pfad zum ersten S",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-aldo-gross-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      33,
+      774,
+      1786,
+      3416
+    ],
+    "out": [
+      1753,
+      2642
+    ],
+    "orient": {
+      "s0": 0.868,
+      "s180": 0.777,
+      "n0": 3,
+      "n180": 2,
+      "t0": "Hier pede 87",
+      "t180": "87 apu",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "via-degli-amici-massodi-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      29,
+      928,
+      1884,
+      3215
+    ],
+    "out": [
+      1855,
+      2287
+    ],
+    "orient": {
+      "s0": 11.671,
+      "s180": 11.672,
+      "n0": 41,
+      "n180": 45,
+      "t0": "09 Abstieg:Abseilen uberdie Route. Uber das Dach. Verlauf: In der SL4 fuhrt eine 7a-Variante direkt Abstieg:Abseilen Gbe",
+      "t180": "Brentagruppe CASTELALTO DEIMASSODI[1800m] 28.ISEGRETIDICAMELOT(NE) Andrea Zanetti&C (2000) Lange:225m(6SL) Schwierigkeit",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-degli-amici-massodi-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      120,
+      998,
+      1859,
+      3237
+    ],
+    "out": [
+      1739,
+      2239
+    ],
+    "orient": {
+      "s0": 10.326,
+      "s180": 10.228,
+      "n0": 33,
+      "n180": 28,
+      "t0": "Rosengartengruppe PORTENEIGRE[2230m] 1.VIADELRIFUGIO (S) F.Giongo(2006) 2.VUOTO D'ARIA (S) Lange:100m(5SL) C.Pastore (20",
+      "t180": "72 tasegeln,wobei er dieThermik derDolomiten fr Sportkletten.Zudem ist er Rekordhalter imDel widmeter sich auchmit groBe",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-degli-amici-massodi-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      29,
+      1092,
+      1749,
+      3295
+    ],
+    "out": [
+      1720,
+      2203
+    ],
+    "orient": {
+      "s0": 1.809,
+      "s180": 1.92,
+      "n0": 35,
+      "n180": 58,
+      "t0": "A2540 2797 2292 Pso deile 0C97 Catinaccio ExRif.e RifStella lapeneng A2779 A2376 Cima 7618 2981 ORLPSO Sagtner 15 Atbert",
+      "t180": "ROSENGARTENGRUPPE ZUGANG Die hier beschriebenen Routen erreichtman ab der Gardeccia Hutte,die am Fu derfantast Ostwand d",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-degli-amici-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      470,
+      1790,
+      3199
+    ],
+    "out": [
+      1790,
+      2729
+    ],
+    "orient": {
+      "s0": 0.917,
+      "s180": 0.782,
+      "n0": 1,
+      "n180": 1,
+      "t0": "119",
+      "t180": "119",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "via-degli-amici-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      5,
+      1038,
+      1884,
+      3337
+    ],
+    "out": [
+      1879,
+      2299
+    ],
+    "orient": {
+      "s0": 1.288,
+      "s180": 1.337,
+      "n0": 6,
+      "n180": 6,
+      "t0": "121 19.0ttvolante 21.Acquafun 18.OItrelaporta 20. Oro e carbone W.Tidentina",
+      "t180": "o.Tridentina 20.Oro e carbone 18.otrelaporta 21.Acquafun 19.0tovolante 121",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-degli-amici-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      185,
+      777,
+      1884,
+      3405
+    ],
+    "out": [
+      1699,
+      2628
+    ],
+    "orient": {
+      "s0": 3.88,
+      "s180": 5.232,
+      "n0": 17,
+      "n180": 24,
+      "t0": "123 sten ubrig. Sthwierigkeit:7a[6bobl./2/ Lange:360m[11SL] 19.OTTOVOLANTE(NO) tht. Astieg:WeiternachudenbiszumPaddrzur ",
+      "t180": "aausdauernd. inlante.50m,5b. ba+ aleistenundoenlochn.30m 9schhinn gande erschneidung, danach Platte.30m, b/6b+ SL1O: Der",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-dei-camosci-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      39,
+      742,
+      1818,
+      3251
+    ],
+    "out": [
+      1779,
+      2509
+    ],
+    "orient": {
+      "s0": 0.92,
+      "s180": 2.218,
+      "n0": 1,
+      "n180": 2,
+      "t0": "146",
+      "t180": "Sellagruppe 146",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-dei-camosci-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      820,
+      1884,
+      3667
+    ],
+    "out": [
+      1884,
+      2847
+    ],
+    "orient": {
+      "s0": 8.884,
+      "s180": 10.251,
+      "n0": 24,
+      "n180": 34,
+      "t0": "148 Felsblock mitEinsellangen 5b ZoneEinseilangen 35m $20m 25mg 6a+ Abstieg:Zu FuB uber die Cengia dei Camosci. mobil zw",
+      "t180": "36.PAPAGIOVANNIPAOLOII (S) B.De Francesch undFVanzetta.(1978) Sellagruppe Saniertvon R.Bernardmit G.Bonanno,L.Trippa, C.",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-dei-camosci-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      818,
+      1884,
+      3443
+    ],
+    "out": [
+      1884,
+      2625
+    ],
+    "orient": {
+      "s0": 10.175,
+      "s180": 10.31,
+      "n0": 26,
+      "n180": 32,
+      "t0": "150 Material:14 Expressschlingen Schwierigkeit:6c(6a obl.l/S1// Lange:240m(9SL) R.Galvagni,D.Filippi.F.Lindner [2016] 39",
+      "t180": "Sellagruppe SASSPORDOI[2950m] ZUSTIEG: hochsten Punkt.Wennder Weg steilerwirdnachrechts queren und uberden steilen Hang ",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-del-caminetto-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      813,
+      1884,
+      3413
+    ],
+    "out": [
+      1884,
+      2600
+    ],
+    "orient": {
+      "s0": 10.254,
+      "s180": 11.535,
+      "n0": 31,
+      "n180": 36,
+      "t0": "100 6a+ stiegsweg folgen. 6a+ Abstieg:Am Ausstieg dem eingerichteten Ab- 638.ihn kurz darauf verlassen und rechts weiter",
+      "t180": "Sellagruppe PIZESDELVALUN[2800m] PALADELLE GUIDE 1.GINOBELUMAT(O) Manuel Agreiter (2016) Lange:160m(6SL) Schwierigkeit:6",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-del-caminetto-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      755,
+      1884,
+      3383
+    ],
+    "out": [
+      1884,
+      2628
+    ],
+    "orient": {
+      "s0": 11.578,
+      "s180": 11.607,
+      "n0": 37,
+      "n180": 45,
+      "t0": "100 16a+ Abstieg: Am Ausstieg dem eingerichteten Ab- 16a+ charakteristischen schwarzen Streifen.0,30Std. 18m nach links ",
+      "t180": "Sellagruppe PIZESDELVALUN[2800m] PALA DELLE GUIDE 1.GINOBELUMAT(O) Manuel Agreiter (2016) Lange:160m(6SL) Schwierigkeit:",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-del-caminetto-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      15,
+      779,
+      1884,
+      3344
+    ],
+    "out": [
+      1869,
+      2565
+    ],
+    "orient": {
+      "s0": 0.918,
+      "s180": 0.919,
+      "n0": 1,
+      "n180": 1,
+      "t0": "101",
+      "t180": "101",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-del-camino-fanis-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      658,
+      1884,
+      3370
+    ],
+    "out": [
+      1884,
+      2712
+    ],
+    "orient": {
+      "s0": 2.617,
+      "s180": 2.841,
+      "n0": 16,
+      "n180": 28,
+      "t0": "152 5b/c:1 15b/c 5b/c 26m mittleres Band 15C gola 152m 5b +e9 5b/c 52m. 5b 5b/c Sellagruppe",
+      "t180": "Sellagruppe 3a 27m 5b/c 35m 5b 52ml 5b/c 6a+ 5b 16c 15c gola 33m 16c 30m mittieres Band 5b +26m 50m4 22m 5b/c 947m 35mo ",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-del-camino-fanis-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      56,
+      730,
+      1884,
+      3387
+    ],
+    "out": [
+      1828,
+      2657
+    ],
+    "orient": {
+      "s0": 9.243,
+      "s180": 11.618,
+      "n0": 49,
+      "n180": 60,
+      "t0": "154 40m,6a.2BH,2Sanduhren SL10:Nach rechts hoch und geradebis zum Gipfel. an schonen Grifen gerade hoch zum Stand.50m. 5",
+      "t180": "40.ATTRAVERSOILCUORE(W) I.FellerS.Matasson Sellagruppe Lange:360m(10SL) Schwierigkeit:6c+(6b+obl.)/SR2/ll Material:12Exp",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-del-camino-fanis-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      421,
+      1778,
+      3440
+    ],
+    "out": [
+      1778,
+      3019
+    ],
+    "orient": {
+      "s0": 8.008,
+      "s180": 9.207,
+      "n0": 51,
+      "n180": 68,
+      "t0": "156 schneidungen zum Gipfel weiter klettert. Pfeilers, wo man auf eine beunruhigende Terrasse 166 einen Pfeiler, dann ge",
+      "t180": "42.GIRODIGIOSTRA(W) S.MatassoniD.Negretti.A.Pederiva (2011) Sellagruppe Lange:560m(16SL) 5b Schwierigkeit:7a+[6c+obl.J/S",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-del-drago-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      1095,
+      1884,
+      3577
+    ],
+    "out": [
+      1884,
+      2482
+    ],
+    "orient": {
+      "s0": 7.74,
+      "s180": 11.47,
+      "n0": 26,
+      "n180": 31,
+      "t0": "134 Pfad stot, der zumKlettersteigfuhrt. nachlinks aufsteigen und weiter,mitman aufden Abstieg:Mit Vorsicht uberdas Gero",
+      "t180": "Sellagruppe PARETEDELLE MESULES 25.DOTTORSCINTILLA(NW) RolyGalvagni.MassimoMaceriClaudioZadra(2005) in Richtung Kletters",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-del-drago-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      968,
+      1884,
+      3569
+    ],
+    "out": [
+      1884,
+      2601
+    ],
+    "orient": {
+      "s0": 11.665,
+      "s180": 11.672,
+      "n0": 47,
+      "n180": 52,
+      "t0": "136 eine kurze Abseillange. Turms folgen:Stufen mit Passagen im llGradund Abstieg: Der Abstieg des Normalwegs des Ersten",
+      "t180": "Sellagruppe ERSTERSELLATURM[2533m] 26.THEBERNARDS(S) Renato Bernard,EtienneundPetra Bernard (2012) 28.DELENDA CARTHAGO (",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-del-drago-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      850,
+      1884,
+      3573
+    ],
+    "out": [
+      1884,
+      2723
+    ],
+    "orient": {
+      "s0": 1.429,
+      "s180": 1.573,
+      "n0": 21,
+      "n180": 25,
+      "t0": "92: 1+39 +9: 1+e9 q91 25m茶 76a 6c+ 39: WOE+ 25m号 20m起 15c I+e9 20m 20m 16a 007 99 20m 20m",
+      "t180": "20m 20m 6b: 16a 20m 20m 5c/6a 20m 6a+: 15c 6a 20m起 20m 16a 25m 30m 6c+ 25m 25m :20m 16b 6a+1 :6a+ 30m 6c+1",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-dell-arma-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      48,
+      788,
+      1884,
+      4066
+    ],
+    "out": [
+      1836,
+      3278
+    ],
+    "orient": {
+      "s0": 12.83,
+      "s180": 12.85,
+      "n0": 46,
+      "n180": 40,
+      "t0": "4.VIADELL'ARMA(SO) Sandro und Ferruccio Vidi,Pietro dei Cas, Gianluca Brentagruppe Casulla,Sergio Romano (1991) Lange:20",
+      "t180": "26 ba. Band.30m,6a biszumStand.25m,6b. m,6a+. kleinere,athletische Oberhange bis zum Stand.25 SL5: Nach rechts und weite",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-dell-arma-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      42,
+      951,
+      1807,
+      3020
+    ],
+    "out": [
+      1765,
+      2069
+    ],
+    "orient": {
+      "s0": 0.645,
+      "s180": 0.709,
+      "n0": 1,
+      "n180": 1,
+      "t0": "27",
+      "t180": "27",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-dell-arma-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-dell-ingegnere-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      188,
+      999,
+      1831,
+      3227
+    ],
+    "out": [
+      1643,
+      2228
+    ],
+    "orient": {
+      "s0": 12.736,
+      "s180": 12.857,
+      "n0": 34,
+      "n180": 40,
+      "t0": "36 Hutte. sun,schwierigerl: Material:10 Expressschlingen Schwierigkeit:6c(6bobt.//S2/] Lange:225m(7SL) PiergiorgioVidFed",
+      "t180": "Brentagruppe CASTELLETTO INFERIORE DI VALLESINELL 13.VIADELL'INGEGNERE(S) Abstieg: Abseilen uber die Kamine des No Pierg",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-dell-ingegnere-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      1071,
+      1709,
+      3443
+    ],
+    "out": [
+      1709,
+      2372
+    ],
+    "orient": {
+      "s0": 1.219,
+      "s180": 1.322,
+      "n0": 8,
+      "n180": 14,
+      "t0": "37 P40m 199 45m cengia 16c 16a 25m单",
+      "t180": "25mg 175a 28m 16a 申28m 6c 35m 16b cengia 45m 7i24m 5b7 40m 37",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-della-luna-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      10,
+      687,
+      1745,
+      3033
+    ],
+    "out": [
+      1735,
+      2346
+    ],
+    "orient": {
+      "s0": 0.922,
+      "s180": 0.891,
+      "n0": 2,
+      "n180": 2,
+      "t0": "125 erFelsblock",
+      "t180": "erFelsblock 125",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "via-della-luna-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      751,
+      1884,
+      3297
+    ],
+    "out": [
+      1884,
+      2546
+    ],
+    "orient": {
+      "s0": 10.038,
+      "s180": 10.14,
+      "n0": 19,
+      "n180": 23,
+      "t0": "126 99 Abstieg:Bis zum Gipfel,dann in wenigen Minuten Spitzedes Gerollkegels.0,30 Std. Parkplatz des Tridentina-Kletters",
+      "t180": "Sellagruppe WESTLICHER MURDEPISCIADU 21.ACQUAFUN(N) Roly Galvagni,Massimo Maceri(2004] Lange:380m【12SL) Schwierigkeit:6b",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-della-luna-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      99,
+      822,
+      1884,
+      3252
+    ],
+    "out": [
+      1785,
+      2430
+    ],
+    "orient": {
+      "s0": 0.919,
+      "s180": 0.919,
+      "n0": 1,
+      "n180": 1,
+      "t0": "132",
+      "t180": "132",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-della-madonna-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      708,
+      1883,
+      3349
+    ],
+    "out": [
+      1883,
+      2641
+    ],
+    "orient": {
+      "s0": 11.666,
+      "s180": 11.666,
+      "n0": 74,
+      "n180": 83,
+      "t0": "236 (2 60m Seile). dazu mit dem Abseilen am Ende der SL8 beginnen Mankannauchberdie LiniederForza5abseilen. die zuruck z",
+      "t180": "IVTORRIONEDIMONDEVAL Formin 7.L'UOMOVOLANTE(S) 8.FORZA5(S) FLeardi,V.Ranzato (2016) Fardianzatorgamneenuzz Lange:300m(9S",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-della-madonna-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      630,
+      1884,
+      3388
+    ],
+    "out": [
+      1884,
+      2758
+    ],
+    "orient": {
+      "s0": 1.338,
+      "s180": 1.489,
+      "n0": 16,
+      "n180": 22,
+      "t0": "239 199 55m 15m 7a+ 6a/A0 99: jeg 39 5c 5b 1+9 25m 99 W070 25m起",
+      "t180": "50mg 25ml 45m 040m 5b 25m 40m 5b 5c 25m 25m 5a/ 15mg 35m :6b 25m 6a/AD 15m中 55m 40ml :4a 239",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-della-madonna-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      623,
+      1492,
+      3476
+    ],
+    "out": [
+      1492,
+      2853
+    ],
+    "orient": {
+      "s0": 0.775,
+      "s180": 0.903,
+      "n0": 2,
+      "n180": 11,
+      "t0": "Ra Gusela(Sebastiana Spigolon) fbequmemBa",
+      "t180": "MammaePapafoRenatoBernardl abo.3m. kannmanaat derLnedor nichtme Abschnimitga nahs fbeguemem Bardn RaGusela(oSebastano Sp",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-delle-guide-averau-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      130,
+      479,
+      1884,
+      3239
+    ],
+    "out": [
+      1754,
+      2760
+    ],
+    "orient": {
+      "s0": 8.809,
+      "s180": 8.818,
+      "n0": 17,
+      "n180": 18,
+      "t0": "Marmolada TORRE DELLE POCIACE[2176m] Sche,lohnende Kletterei. 1.IPERPOCIACE(W) Fabio Giongo (1999) Lange:190m(7SL) Schwi",
+      "t180": "78 an den Fub der Torre delle Pociace, Einstieg bei ei- Zustieg:Ab San Giovanni auf dem Weg Nr. 630 bis Material:10 Expr",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-delle-guide-averau-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      1616,
+      1884,
+      3253
+    ],
+    "out": [
+      1884,
+      1637
+    ],
+    "orient": {
+      "s0": 1.418,
+      "s180": 1.321,
+      "n0": 18,
+      "n180": 14,
+      "t0": "da-Lochen.Te 5C+1 53 oHsich uteoderauf Wens 30m Igen:dabeimes s Aut halten bist 25m 6c 6a+ 25mb 25m 16a+ 6h+ $50m 16c 85",
+      "t180": "7a1 W529 +9 +e91 25m +e9 139 139 sAuthalten bism gen;dabeimes. ute oder auf Wegm 6a da-Lochn.Te 1+39",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "via-delle-guide-torre-lago-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      0,
+      978,
+      1834,
+      3789
+    ],
+    "out": [
+      1834,
+      2811
+    ],
+    "orient": {
+      "s0": 11.381,
+      "s180": 11.416,
+      "n0": 25,
+      "n180": 27,
+      "t0": "RenatoBernard Einstieg zu gelangen,muss man einekleine Rinne in wenigen Minuten am Fu der Ostwand.Um zum metz Hutte star",
+      "t180": "Sellagruppe FUNFFINGERSPITZE[2900m] Langkofel und der Funffingerspitze liegt. DITO DI DIO 44. PARAVIS (O) uberwinden (Fi",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-delle-guide-torre-lago-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      19,
+      779,
+      1884,
+      3367
+    ],
+    "out": [
+      1865,
+      2588
+    ],
+    "orient": {
+      "s0": 7.527,
+      "s180": 7.53,
+      "n0": 14,
+      "n180": 15,
+      "t0": "162 16b Tolles Piazen in der zweiten Seillange Material:8Expressschlingen Schwierigkeit:6b/S1/l Lange:35m(2SL) 46. LIA (",
+      "t180": "Sellagruppe COLRODELLA[2400m] tion der Seilbahn.0,20 Std. 45.PERIBROCCHI(S) Lange:60m(3SL) Schwierigkeit:4b/S1/ Material",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-stefano-vidi-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      7,
+      0,
+      1884,
+      3345
+    ],
+    "out": [
+      1877,
+      3345
+    ],
+    "orient": {
+      "s0": 11.674,
+      "s180": 11.542,
+      "n0": 41,
+      "n180": 34,
+      "t0": "8.VIASTEFANOVIDI(SW) Ferrucciound Valter Vidi,Paolo Viviani (2015) Brentagruppe Lange:165m(6SL) Schwierigkeit:6b(6aobb)/",
+      "t180": "30 zum Pfad vom Ruckweg lungreichtein 60mSeil. Schwierigkeit:5c(5aobl./S1) AlbertoDamioli (2004) 10.SOLIST Routen. sichd",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-stefano-vidi-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      898,
+      1670,
+      3245
+    ],
+    "out": [
+      1670,
+      2347
+    ],
+    "orient": {
+      "s0": 1.596,
+      "s180": 1.398,
+      "n0": 25,
+      "n180": 15,
+      "t0": "28m zum Weg zum PassoGroste 5b 25m 20m 4a 16b LA PUNTANELLAROCCIA\" 28m中 A6a 15b 25m Ahstieg zu Ful 25m 5c 25m groe Schup",
+      "t180": "31 Zustegsweg vom Groste 5a Schuppe/Kamin 25m 56 25m 15b A6a 28m中 \"LAPUNTA NELAROCCIA 16b 28m zumWegzumPassoGroste 28m",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "via-stefano-vidi-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "via-tridentina-sella-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      789,
+      1653,
+      3197
+    ],
+    "out": [
+      1653,
+      2408
+    ],
+    "orient": {
+      "s0": 1.01,
+      "s180": 0.942,
+      "n0": 3,
+      "n180": 3,
+      "t0": "105 egi 16a",
+      "t180": "6a 5c; 105",
+      "method": "default-0"
+    }
+  },
+  {
+    "file": "via-tridentina-sella-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      207,
+      863,
+      1884,
+      3283
+    ],
+    "out": [
+      1677,
+      2420
+    ],
+    "orient": {
+      "s0": 0.881,
+      "s180": 0.918,
+      "n0": 2,
+      "n180": 1,
+      "t0": "105 e9",
+      "t180": "105",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "via-tridentina-sella-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      88,
+      602,
+      1814,
+      3326
+    ],
+    "out": [
+      1726,
+      2724
+    ],
+    "orient": {
+      "s0": 2.114,
+      "s180": 0.944,
+      "n0": 3,
+      "n180": 3,
+      "t0": "107 steigen Sellar",
+      "t180": "beillarg steigen 107",
+      "method": "ocr"
+    }
+  },
+  {
+    "file": "zordano-text.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      763,
+      1884,
+      3379
+    ],
+    "out": [
+      1884,
+      2616
+    ],
+    "orient": {
+      "s0": 10.323,
+      "s180": 10.276,
+      "n0": 33,
+      "n180": 32,
+      "t0": "3.ZORDANO(SW) Piergiorgio Vidi,Tarcisio Beltrami (2004) Lange:240m(8SL) Schwierigkeit:6c/S2/l Material:15Expressschlinge",
+      "t180": "25m len den Weg verlassen hat;oder uber die Route absei- der Kehre vorbei, an der man zuvor beim Zustieg und hierauf dem",
+      "method": "ocr-close"
+    }
+  },
+  {
+    "file": "zordano-topo.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 180,
+    "crop": [
+      170,
+      860,
+      1829,
+      3259
+    ],
+    "out": [
+      1659,
+      2399
+    ],
+    "orient": {
+      "s0": 0.786,
+      "s180": 0.786,
+      "n0": 1,
+      "n180": 1,
+      "t0": "23",
+      "t180": "23",
+      "method": "ocr-weak-180"
+    }
+  },
+  {
+    "file": "zordano-wall.jpg",
+    "src": [
+      1884,
+      4080
+    ],
+    "rot": 0,
+    "crop": [
+      0,
+      930,
+      1884,
+      3126
+    ],
+    "out": [
+      1884,
+      2196
+    ],
+    "orient": {
+      "s0": 2.904,
+      "s180": 2.778,
+      "n0": 27,
+      "n180": 20,
+      "t0": "SUDWESTWAND DER CORNA ROSSA MIT DEN ROUTEN ten tes Am- ort- och- und den Diglio ezur eg Nr. Lar- ndfub. punsy rechts ite",
+      "t180": "17 4.Via dellArma 3.Zordano 7.Un indovinomidisse-Soloist 2.Quinto e Lina 6.Via Stefano Vidi 1.Un altro giro di giostra r",
+      "method": "ocr-close"
+    }
+  }
+]

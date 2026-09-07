@@ -248,6 +248,45 @@
         en: "E-bike on the Fanes forest road is the only thing that makes Col Bechei a sane day.",
         de: "E-Bike auf der Fanes-Forststraße macht Col Bechei zum machbaren Tag."
       }
+    },
+    santacroce: {
+      parking: { name: "La Crusc 1 / Santa Croce chairlift (Badia)", lat: 46.6089, lng: 11.8962 },
+      start: { name: "Santuario Santa Croce / Sass dla Crusc west base", lat: 46.6143, lng: 11.9383 },
+      ebike: {
+        kind: "bahn",
+        walk: "0:45–1:00 from sanctuary to wall",
+        ride: "—",
+        saveMin: 0,
+        depot: "La Crusc valley station / Badia",
+        en: "Chair to Santa Croce sanctuary, then trail / scree to the west wall. Confirm lift hours.",
+        de: "Sesselbahn zum Heiligkreuz-Heiligtum, dann Weg / Geröll zur Westwand. Bahnzeiten prüfen."
+      }
+    },
+    gardeccia: {
+      parking: { name: "Gardeccia / Vajolet (Rosengarten)", lat: 46.447, lng: 11.632 },
+      start: { name: "Scalette path 583 / Rosengarten towers", lat: 46.455, lng: 11.64 },
+      ebike: {
+        kind: "skip",
+        walk: "0:20–0:40",
+        ride: "road only",
+        saveMin: 5,
+        depot: "Gardeccia",
+        en: "Park at Gardeccia. Walk the Scalette. Leave bikes at the lot.",
+        de: "Parken in Gardeccia. Scalette zu Fuß. Räder am Parkplatz."
+      }
+    },
+    dibona: {
+      parking: { name: "Rifugio Dibona parking", lat: 46.5355, lng: 12.0685 },
+      start: { name: "Tofana di Rozes · Primo Pilastro", lat: 46.54, lng: 12.075 },
+      ebike: {
+        kind: "skip",
+        walk: "0:30–0:45",
+        ride: "toll / hut road",
+        saveMin: 0,
+        depot: "Dibona lot",
+        en: "Drive the Dibona hut road when open. Short walk to the first pillar.",
+        de: "Dibona-Hüttenstraße wenn offen. Kurzer Fußweg zum ersten Pfeiler."
+      }
     }
   };
 
@@ -360,7 +399,74 @@
     "dolo-sport-rodella": "sella",
     "dolo-sport-hauenstein": "seiser",
     "dolo-sport-carezza": "vael",
-    "dolo-sport-sass-dlacia": "vallon"
+    "dolo-sport-sass-dlacia": "vallon",
+
+    // Conz New Age — only hubs we can stand behind. Unmapped Conz cards hide nav.
+    "conz-un-altro-giro-di-giostra": "brenta",
+    "conz-quinto-e-lina": "brenta",
+    "conz-zordano": "brenta",
+    "conz-via-dell-arma": "brenta",
+    "conz-pisolo": "brenta",
+    "conz-gongolo": "brenta",
+    "conz-architetto-10": "brenta",
+    "conz-via-stefano-vidi": "brenta",
+    "conz-un-indovino-mi-disse": "brenta",
+    "conz-soloist": "brenta",
+    "conz-aurora": "brenta",
+    "conz-ciliegia": "brenta",
+    "conz-via-dell-ingegnere": "brenta",
+    "conz-kirkaemasun": "brenta",
+    "conz-raponzolo": "brenta",
+    "conz-primi-passi-da-primo": "brenta",
+    "conz-un-sorriso-per-tutti": "brenta",
+    "conz-in-safta-ft-ci": "brenta",
+    "conz-le-soleil-te-regarde": "brenta",
+    "conz-hakuna-matata": "brenta",
+    "conz-trilly-black-white": "croz",
+    "conz-lady-castelli": "croz",
+    "conz-i-violinisti": "croz",
+    "conz-la-gioventu-dei-vecchi-eroi": "croz",
+    "conz-la-ruga-della-madonnina": "croz",
+    "conz-in-rispetto-del-passato": "croz",
+    "conz-via-degli-amici-massodi": "croz",
+    "conz-riccardo": "croz",
+    "conz-occhio-becco": "gardeccia",
+    "conz-il-fuoco-fra-le-nuvole": "gardeccia",
+    "conz-della-fonte-della-giovinezza": "gardeccia",
+    "conz-via-delle-guide-averau": "cinque",
+    "conz-via-del-caminetto": "sella",
+    "conz-via-tridentina-sella": "sella",
+    "conz-finche-ce-vita": "fanes",
+    "conz-via-degli-amici": "fanes",
+    "conz-via-della-luna": "fanes",
+    "conz-via-del-drago": "fanes",
+    "conz-via-dei-camosci": "fanes",
+    "conz-via-del-camino-fanis": "fanes",
+    "conz-via-delle-guide-torre-lago": "fanes",
+    "conz-second-life": "valparola",
+    "conz-berge-in-flamme": "falzarego",
+    "conz-sturmtruppen": "falzarego",
+    "conz-ultimatule": "falzarego",
+    "conz-ruben-gonzales": "falzarego",
+    "conz-compay-segundo": "falzarego",
+    "conz-corto-maltese": "falzarego",
+    "conz-fante-di-cuori": "falzarego",
+    "conz-odio-la-guerra": "falzarego",
+    "conz-gaudeamus": "falzarego",
+    "conz-brigida": "falzarego",
+    "conz-pachia": "falzarego",
+    "conz-la-grande-guerra": "falzarego",
+    "conz-gugu": "falzarego",
+    "conz-spigolo-zero": "dibona",
+    "conz-finlandia": "cinque",
+    "conz-dibona-nasce": "cinque",
+    "conz-el-mezdi": "santacroce",
+    "conz-la-crusc": "santacroce",
+    "conz-tridentina-crusc": "santacroce",
+    "conz-via-della-madonna": "santacroce",
+    "conz-ieri-oggi-domani": "santacroce",
+    "conz-lueckenbuesser": "santacroce",
+    "conz-banane": "santacroce"
   };
 
   window.APPROACH_HUBS = Object.assign(window.APPROACH_HUBS || {}, hubs);

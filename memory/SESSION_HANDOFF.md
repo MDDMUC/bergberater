@@ -1,37 +1,20 @@
 # Session handoff
 
-**Current focus:** Conz *Dolomiti New Age* import + **password gate**. Quality pass still open (`memory/CONZ-GAPS.md`).
+**Updated:** 2026-09-07 (session end)
 
-Antonio/Martin Dolomites trip is **soon, dates not locked**. No trip file yet.
+**Current focus:** Dolomites is a **trip catalog + Conz book**, separate from Home Alps weekend planner. Conz assets live in `web/assets/topos/dolomites/guidebook/conz-new-age/`. Password gate: `strawberry`.
 
-## Password
+**Do next**
+1. Hard-refresh and spot-check `#/dolomites/book` after the user’s manual JPG/EXIF pass (agent must **not** blanket-rotate or strip EXIF without asking).
+2. Lock Antonio/Martin Dolomites trip dates → write `trips/`.
+3. Optional: fill remaining Conz topo gaps (`memory/CONZ-GAPS.md`).
+4. Deploy when ready (Vercel).
 
-Site gate password: **`strawberry`**
-
-- Code: `web/gate.js` (sessionStorage; change the `PASS` constant to rotate)
-- Client-side only — direct asset URLs are still fetchable. Prefer Vercel Deployment Protection later for real locking.
-
-## Conz import status
-
-- **74** Conz-touched Dolomites cards (`web/dolomites-conz.js`); full Dolomites pool **~179**
-- Topos **68** / walls **35** / text pages on nearly all
-- Images: `web/assets/topos/dolomites/guidebook/conz-new-age/`
-- Inventory: `inbox/guidebook/CONZ-INVENTORY.md`
-- Gaps note: `memory/CONZ-GAPS.md`
-- OCR pass2 ledger: `inbox/guidebook/ocr-pass2-ledger.json`
-- Rebuild: `python inbox/guidebook/build_conz_import.py`
-
-**Still missing topos in the shoot:** Hakuna Matata, Trilly / Lady Castelli / I Violinisti, Dibona–Nasce, Odio la Guerra.
-
-## If they message next
-
-1. Deploy so gate + Conz assets hit production.
-2. Lock trip dates + valley base; shortlist in-band Conz lines.
-3. Quality pass from `CONZ-GAPS.md` (page numbers, re-shoot missing topos).
-4. Optional: Vercel Deployment Protection (stronger than `gate.js`).
-
-## Do not
-
-- Rank from Munich.
+**Do not**
+- Fall back Conz logistics to Tölzer `local` hub.
 - Confuse Averau / Cinque Torri / Torre del Lago *Via delle Guide*.
-- Copy VL / Panico / Scoiattoli plates.
+- Auto-rotate Conz JPGs or strip EXIF orientation the user set.
+
+**Locks:** Bad Tölz home; max UIAA 6; max 10 pitches; plaisir-first; no stolen topos.
+
+**Open:** trip dates; a few book pages may still need human eye; 6 missing topos still listed in gaps.

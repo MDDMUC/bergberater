@@ -36,11 +36,12 @@ window.SELECTION_DOLOMITES = {
   maxPitches: 10,
   topN: 12,
   weights: {
-    aspect: 28,
-    grade: 24,
-    protection: 22,
+    aspect: 30,
+    grade: 26,
+    protection: 24,
     style: 12,
-    day: 6,
+    /* day weight off — no Sat/Sun weather split on Dolomites */
+    day: 0,
     approach: 8
   }
 };
