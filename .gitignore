@@ -10,7 +10,8 @@ __pycache__/
 
 .vercel
 .env*
-public/
+!.env.example
+.next/
 
 # Raw guidebook phone dumps (labeled assets live under web/assets/)
 Photos-*.zip

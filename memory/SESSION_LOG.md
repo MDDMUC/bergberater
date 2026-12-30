@@ -192,3 +192,10 @@ Catalog is now 101 named cards.
 
 **Open:** Antonio/Martin Dolomites trip dates; remaining Conz topo gaps; spot-check book pages after hard-refresh; do not auto-rotate user EXIF work.
 
+## 2026-12-30 — Replace production site with the sports app
+
+- Production project `strawberry` (https://bergberater.vercel.app) deploys from this repo’s `main`.
+- The Vercel CLI on this machine is the GHOSTSignal team and returns 403 for team `mddmucs-projects`, so the deploy path is a push to `main`.
+- Root build is now the Next.js Strawberry Express sports app. The old static `web/` copy command is removed from `vercel.json`.
+- Climbing files remain in the repo. They are no longer what the production site serves.
+

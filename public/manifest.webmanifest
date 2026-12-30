@@ -1,0 +1,12 @@
+{
+  "name": "Strawberry Express",
+  "short_name": "Strawberry",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#D54855",
+  "lang": "en-GB",
+  "icons": [
+    { "src": "/assets/strawberry.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
