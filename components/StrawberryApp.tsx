@@ -267,7 +267,8 @@ export function StrawberryApp() {
   const usingLive = Boolean(live?.length);
   const awards = sync ? [...SYNC_AWARDS, ...AWARDS] : AWARDS;
   const ids = selectedSports(group, sub);
-  const anchor = sync ? SYNC_ACTIVITY.date : DEMO_DATE;
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(new Date());
+  const anchor = usingLive ? today : sync ? SYNC_ACTIVITY.date : DEMO_DATE;
   const scopeKey = year + ":" + [...ids].sort().join(",");
   const goal = goals[scopeKey] || targetDefaults(ids as never);
   const bounds: [string, string] = year === "All time" ? ["2024-01-01", anchor] : [year + "-01-01", year === "2026" ? anchor : year + "-12-31"];
