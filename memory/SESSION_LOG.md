@@ -199,3 +199,10 @@ Catalog is now 101 named cards.
 - Root build is now the Next.js Strawberry Express sports app. The old static `web/` copy command is removed from `vercel.json`.
 - Climbing files remain in the repo. They are no longer what the production site serves.
 
+## 2026-12-31 — Live sports app, connections paused
+
+- Production https://bergberater.vercel.app serves the Next.js sports app. Vercel project `strawberry` on team `mddmucs-projects` (account `hello-6738`). Output directory `web` was cleared after it made the Next build fail.
+- `3ff93a8` is deployed. Connected data uses today in Europe/Berlin instead of the 28 December sample cutoff.
+- Strava and Garmin connection work is paused. A fake Garmin key is rejected by the live route. No real Personal API key was tested. Strava still needs an app, callback domain `bergberater.vercel.app`, and server secrets. Do not read another athlete through a browser login.
+- Climbing files remain in this repo. They are not the live page.
+
